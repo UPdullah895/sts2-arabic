@@ -8,7 +8,7 @@
   "MUZZLE.description": "لم تعد تستطيع زيادة الصحة القصوى. والعلاج الذي تتلقاه [red]يُنصَّف[/red].",
   "MUZZLE.flavor": "يشتدّ حين يصبح التنفس أهم ما يكون.",
   "MUZZLE.title": "الكِمام",
-  "PLAGUE_SHIELD.description": "تكسب الوحوش [blue]{Percent}%[/blue] صحة قصوى وصدًّا وعلاجًا إضافيًا. كل رصّة [blue]1[/blue] إضافية تضيف [blue]{Percent}%[/blue] أخرى.",
+  "PLAGUE_SHIELD.description": "تكسب الوحوش [blue]{Percent}%[/blue] صحة قصوى ودرعًا وعلاجًا إضافيًا. كل رصّة [blue]1[/blue] إضافية تضيف [blue]{Percent}%[/blue] أخرى.",
   "PLAGUE_SHIELD.flavor": "ثقيل بما يكفي لصدّ الزمن نفسه.",
   "PLAGUE_SHIELD.title": "درع الطاعون",
   "PLAGUE_SPEAR.description": "تلحق الوحوش [blue]{Percent}%[/blue] ضرر هجوم إضافيًا. كل رصّة [blue]1[/blue] إضافية تضيف [blue]{Percent}%[/blue] أخرى.",

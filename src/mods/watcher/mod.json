@@ -1,0 +1,12 @@
+{
+  "id": "ArabicPack_Watcher",
+  "name": "تعريب المراقب (Watcher)",
+  "author": "abdullah",
+  "description": "تعريب عربي كامل لشخصية المراقب ومود النبي: 714 نصًا (بطاقات، قوى، آثار، حوارات القدماء).",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}

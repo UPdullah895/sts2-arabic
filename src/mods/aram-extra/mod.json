@@ -1,0 +1,12 @@
+{
+  "id": "ArabicPack_HextechRunesSponsorPack",
+  "name": "تعريب ARAM: Mayhem — Extra Expansion",
+  "author": "abdullah",
+  "description": "تعريب عربي لمود ARAM: Mayhem — Extra Expansion (0.10.3).",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}

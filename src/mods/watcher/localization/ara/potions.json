@@ -1,0 +1,9 @@
+{
+  "AMBROSIA.description": "ادخل وضعية [gold]الألوهية[/gold].",
+  "AMBROSIA.title": "أمبروسيا",
+  "BOTTLED_MIRACLE.description": "أضف 2 [gold]معجزات[/gold] إلى يدك.",
+  "BOTTLED_MIRACLE.title": "معجزة معبأة",
+  "STANCE_POTION.description": "ادخل وضعية [gold]السكينة[/gold] أو [gold]الغضب[/gold].",
+  "STANCE_POTION.selectionScreenPrompt": "اختر وضعية لتدخلها.",
+  "STANCE_POTION.title": "جرعة الوضعية"
+}
