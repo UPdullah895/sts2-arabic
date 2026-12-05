@@ -1,0 +1,18 @@
+{
+  "AUTOMATON-HARDCODED.description": "في بداية المعركة، [gold]رمّز[/gold] هذه البطاقة.",
+  "AUTOMATON-HARDCODED.title": "مضمّن",
+  "AWAKENED-CONJURATION.description": "تحمل هذه البطاقة [gold]استحضارًا[/gold].",
+  "AWAKENED-CONJURATION.extraCardText": "[gold]استحضار[/gold].",
+  "AWAKENED-CONJURATION.title": "استحضار",
+  "CHAMP-CROWNED.description": "لعب هذه البطاقة مجاني.",
+  "CHAMP-CROWNED.title": "متوّج",
+  "CHAMP-SIGNATURE.description": "لعبها مجاني، ولا تتطلب [gold]وضعية[/gold] للعبها، ولا تخرج من [gold]الوضعية[/gold] عند استخدامها.",
+  "CHAMP-SIGNATURE.title": "مميّزة",
+  "CHAMP-STURDY.description": "يتضاعف [gold]درع[/gold] هذه البطاقة.",
+  "CHAMP-STURDY.title": "راسخ",
+  "GUARDIAN-TEMPORAL.description": "تبدأ البطاقة المعركة في [gold]السكون[/gold].",
+  "GUARDIAN-TEMPORAL.title": "زمني",
+  "HERMIT-SEETHING.description": "في أول مرة تلعب فيها هذه البطاقة في كل دور، أعدها إلى [gold]يدك[/gold]، واكسب {Energy:energyIcons()}، واسحب {Cards:plural:بطاقة|{} بطاقات}.",
+  "HERMIT-SEETHING.extraCardText": "أعد هذه البطاقة إلى [gold]يدك[/gold].\nاكسب {Energy:energyIcons()}.\nاسحب {Cards:plural:بطاقة|{} بطاقات}. ",
+  "HERMIT-SEETHING.title": "محتدم"
+}
