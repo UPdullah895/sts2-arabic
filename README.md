@@ -48,6 +48,10 @@
 cd workshop/uploader && ./ModUploader upload -w ../ArabicBaseGame
 ```
 
+> **تحذير**: لا تضع `minBranch`/`maxBranch` في `workshop.json`. الرفع يعلّق عند
+> `CommittingChanges` وينتهي بـ`k_EResultTimeout` (مُختبَر: الحقول سبب المؤكد).
+> اضبط «إصدارات اللعبة المدعومة» من صفحة العنصر في المتصفح إن لزم.
+
 ## التركيب
 
 ```
