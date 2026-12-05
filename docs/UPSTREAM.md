@@ -3,11 +3,14 @@
 الفرع جاهز في نسخة (fork) باسم `UPdullah895`، باسم `arabic-localization`، والملفات
 مطابقة لبنية المستودع (نفس المفاتيح، نفس الترميز، نفس الوسوم).
 
-| المود | المستودع | النصوص | رابط إنشاء الطلب |
+| المود | المستودع | النصوص | الحالة |
 |---|---|---:|---|
-| BaseLib | Alchyr/BaseLib-StS2 | 109 | https://github.com/UPdullah895/BaseLib-StS2/pull/new/arabic-localization |
-| Minty Spire 2 | erasels/Minty-Spire-2 | 25 | https://github.com/UPdullah895/Minty-Spire-2/pull/new/arabic-localization |
-| Import Vanilla Saves | Ind-E/ImportVanillaSaves | 10 | https://github.com/UPdullah895/ImportVanillaSaves/pull/new/arabic-localization |
+| BaseLib | Alchyr/BaseLib-StS2 | 109 | **رُفع الطلب** |
+| Minty Spire 2 | erasels/Minty-Spire-2 | 25 | **رُفع الطلب** |
+
+> Import Vanilla Saves (10 نصوص) استُثني بقرار المالك: نصوصه واجهة إعداد لمرة واحدة
+| ولا يستحق حزمة، وحُذفت حزمته من المشروع.
+
 
 > التوكن المستخدم لا يملك صلاحية إنشاء طلب سحب على مستودعات الآخرين
 > (`Resource not accessible by integration`)، لذلك يُفتح الطلب بضغطة واحدة من الروابط أعلاه.
