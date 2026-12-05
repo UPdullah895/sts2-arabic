@@ -1,0 +1,11 @@
+{
+  "THE_QUEEN_POTION_DEATH_ELIXIR.description": "طبّق {PoisonPower} [gold]سمًّا[/gold]، و{DoomPower} [gold]هلاكًا[/gold]، و{DemisePower} [gold]فناءً[/gold].",
+  "THE_QUEEN_POTION_DEATH_ELIXIR.title": "إكسير الموت",
+  "THE_QUEEN_POTION_ECOSPHERE_BOTTLE.description": "عند موت الهدف، يصبح [gold]أسيرًا[/gold].",
+  "THE_QUEEN_POTION_ECOSPHERE_BOTTLE.title": "صندوق النظام البيئي",
+  "THE_QUEEN_POTION_LAMP_IN_A_BOTTLE.description": "[aqua]اكسب مصباح روح واحدًا.[/aqua]",
+  "THE_QUEEN_POTION_LAMP_IN_A_BOTTLE.title": "مصباح في قارورة",
+  "THE_QUEEN_POTION_MAGIC_MIRROR_SHARD.description": "اختر بطاقة واحدة من [gold]يدك[/gold]. عند فوزك في هذه المعركة، اكسبها كمكافأة [gold]بطاقة[/gold] إضافية.",
+  "THE_QUEEN_POTION_MAGIC_MIRROR_SHARD.selectionScreenPrompt": "اختر بطاقة واحدة.",
+  "THE_QUEEN_POTION_MAGIC_MIRROR_SHARD.title": "شظية المرآة السحرية"
+}

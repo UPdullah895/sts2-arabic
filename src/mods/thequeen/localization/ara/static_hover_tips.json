@@ -1,0 +1,23 @@
+{
+  "QUEEN_SUMMON_DYNAMIC.description": "استدعِ [gold]الملتحم[/gold] بـ[blue]{Summon}[/blue] نقاط صحة.\nإذا كان مستدعى بالفعل، ارفع نقاط صحته القصوى بمقدار [blue]{Summon}[/blue] لهذا القتال.",
+  "QUEEN_SUMMON_DYNAMIC.title": "استدعاء {Summon}",
+  "QUEEN_SUMMON_STATIC.description": "استدعِ [gold]الملتحم[/gold].\nإذا كان مستدعى بالفعل، ارفع نقاط صحته القصوى لهذا القتال.",
+  "QUEEN_SUMMON_STATIC.title": "استدعاء",
+  "THE_QUEEN_SECONDARY_RESOURCE_SOUL_LAMP.description": "ما دمت تملك مصباح الأرواح، يمكن لعب البطاقات [purple]المقيّدة[/purple] مجانًا و[red]تتجاهل القيود[/red]. ولعب بطاقة [purple]مقيّدة[/purple] يستهلك [blue]1[/blue].",
+  "THE_QUEEN_SECONDARY_RESOURCE_SOUL_LAMP.title": "مصباح الأرواح",
+  "binding_oath.description": "يمكن لعب [blue]1[/blue] بطاقة [purple]مقيّدة[/purple] واحدة فقط كل دور. لم يعد [purple]التقييد[/purple] يُزال بنهاية الدور.",
+  "binding_oath.title": "عهد التقييد",
+  "capture.description": "إذا لم يكن الهدف [gold]تابعًا[/gold]، فاكسب [blue]1[/blue] [gold]بطاقة[/gold] إضافية كمكافأة بنهاية القتال. اسحب هذه البطاقة لمعاينة مكافأة الأسر.",
+  "capture.title": "أسر",
+  "fabricate_defensive_derived_cards.description": "[gold]حراسة[/gold]: تعلّم النية: اكسب 10 درعًا.\n[gold]ضجيج[/gold]: تعلّم النية: اسحب بطاقة واحدة. في الدور التالي، اسحب بطاقة واحدة. حسّن البطاقتين بـ[purple]دوار[/purple].",
+  "fabricate_defensive_derived_cards.title": "دفاعي",
+  "fabricate_offensive_derived_cards.description": "[gold]طعنة[/gold]: تعلّم النية: ألحق 11 ضررًا. يفقد الهدف 2 [gold]قوة[/gold] هذا الدور.\n[gold]صاعقة[/gold]: تعلّم النية: ألحق 14 ضررًا.",
+  "fabricate_offensive_derived_cards.title": "هجومي",
+  "forget_intent.description": "إذا كانت نية الملتحم الحالية مسجّلة على إحدى الشعلات، فتُفرَّغ تلك الشعلة وتنتقل النية الحالية إلى النية المسجّلة التالية.",
+  "forget_intent.title": "انسَ",
+  "learn_intent.description": "يضيء [gold]الملتحم[/gold] [blue]1[/blue] شعلة، ويسجّل النية المقابلة، ويحوّل نيته الحالية إلى نية تلك الشعلة.\nإذا أُضيئت الشعلات [blue]3[/blue] كلها، فينفّذ إجراء تلك النية فورًا بدلًا من ذلك.",
+  "learn_intent.title": "تعلّم",
+  "learn_intent.vfx_title": "تعلّم النية",
+  "soul_lamp.description": "ما دمت تملك مصباح الأرواح، يمكن لعب البطاقات [purple]المقيّدة[/purple] مجانًا و[red]تتجاهل القيود[/red]. ولعب بطاقة [purple]مقيّدة[/purple] يستهلك [blue]1[/blue].",
+  "soul_lamp.title": "مصباح الأرواح"
+}

@@ -1,0 +1,12 @@
+{
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE.description": "عند تعلّم نوايا تشترك في اسم [gold]مركّب[/gold] واحد، تُسجَّل كلها في [gold]خانة الشعلة[/gold] نفسها. وإذا احتوت الخانة عدة نوايا، تُنفَّذ كل واحدة منها كإجراء مستقل.",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE.title": "مركّب",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE1.description": "عند تعلّم نوايا تحمل [gold]مركّب-حشرة[/gold]، تُسجَّل كلها في [gold]خانة الشعلة[/gold] نفسها. وإذا احتوت الخانة عدة نوايا، تُنفَّذ كل واحدة منها كإجراء مستقل.",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE1.title": "مركّب-حشرة",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE2.description": "عند تعلّم نوايا تحمل [gold]مركّب-قرابة[/gold]، تُسجَّل كلها في [gold]خانة الشعلة[/gold] نفسها. وإذا احتوت الخانة عدة نوايا، تُنفَّذ كل واحدة منها كإجراء مستقل.",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE2.title": "مركّب-قرابة",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE3.description": "عند تعلّم نوايا تحمل [gold]مركّب-تطور[/gold]، تُسجَّل كلها في [gold]خانة الشعلة[/gold] نفسها. وإذا احتوت الخانة عدة نوايا، تُنفَّذ كل واحدة منها كإجراء مستقل.",
+  "THE_QUEEN_KEYWORD_AMALGAM_COMPOSITE3.title": "مركّب-تطور",
+  "THE_QUEEN_KEYWORD_FADE.description": "عند دخول هذه البطاقة إلى [gold]كومة المهملات[/gold]، [gold]تُستهلك[/gold].",
+  "THE_QUEEN_KEYWORD_FADE.title": "تلاشي"
+}

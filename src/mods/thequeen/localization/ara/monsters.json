@@ -1,0 +1,16 @@
+{
+  "FRIENDLY_AMALGAM.CURSE_OF_KNOWLEDGE.doneLine": "لقد... تمّ الأمر.",
+  "FRIENDLY_AMALGAM.YOUR_JOURNEY_ENDS_HERE.speakLine1": "[red][sine]رحلتك... تنتهي هنا...[/sine][/red]",
+  "FRIENDLY_AMALGAM.YOUR_JOURNEY_ENDS_HERE.speakLine2": "...هل نبدأ؟",
+  "FRIENDLY_AMALGAM.intent_slot_empty.description": "لم تسجّل خانة المشعل هذه أي نيّة بعد.",
+  "FRIENDLY_AMALGAM.intent_slot_empty.title": "خانة فارغة",
+  "FRIENDLY_AMALGAM.name": "ملتحم الرأس المشتعل",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_1": "[gold]{CardTitle}[/gold]... جيد جدًا. سأتذكر هديتك، [gold]{Giver}[/gold].",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_2": "[gold]{CardTitle}[/gold]... بالضبط ما أردته. شكرًا، [gold]{Giver}[/gold].",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_3": "[gold]{CardTitle}[/gold]... سأحسن الانتفاع بهذه الهدية. أحسنت، [gold]{Giver}[/gold].",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_4": "سآخذها، [gold]{Giver}[/gold]. لن أُهدر [gold]{CardTitle}[/gold].",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_5": "[gold]{CardTitle}[/gold]. هه... لديك عين ثاقبة، [gold]{Giver}[/gold].",
+  "QUEEN.ADMISSION_TICKET.giftNotifyQueen_6": "سأحسن استخدام [gold]{CardTitle}[/gold]. كان حكمك سديدًا، [gold]{Giver}[/gold].",
+  "QUEEN.YOU_ARE_MINE.doneLine": "أنت لي!",
+  "QUEEN.marionetteLine": "...يا لوقاحتك!"
+}

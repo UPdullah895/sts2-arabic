@@ -1,0 +1,17 @@
+{
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.aromaPrinciple": "[sine][purple]...يا لعطرٍ فاتن كهذا...[/purple][/sine]",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.banter.alive.endTurnPing": "قبل أن أفقد أعصابي...",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.banter.dead.endTurnPing": "انزل وآنِسني...",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.cardsModifierDescription": "ستظهر بطاقات الملكة الآن في المكافآت والمتاجر.",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.cardsModifierTitle": "بطاقات الملكة",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.description": "بالنسبة إلى [gold]الملكة[/gold]، صعود البرج مجرد تسلية مملة.\nوهي بارعة في صنع المعجزات بـ[gold]مصابيح الأرواح[/gold].",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.eventDeathPrevention": "تش...",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.goldMonologue": "[sine]ستزيّن هذه مجموعتي على نحوٍ بديع...[/sine]",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.possessiveAdjective": "ها",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.pronounObject": "ها",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.pronounPossessive": "لها",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.pronounSubject": "هي",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.title": "الملكة",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.titleObject": "الملكة",
+  "THE_QUEEN_CHARACTER_QUEEN_CHARACTER.unlockText": "العب جولة واحدة بـ[blue]{Prerequisite}[/blue] لفتح هذه الشخصية."
+}
