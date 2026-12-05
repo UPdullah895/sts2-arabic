@@ -1,0 +1,16 @@
+{
+  "ARROW.count": "{Arrows:cond:>0?(لديك [blue]{Arrows}[/blue] {Arrows:plural:سهم|أسهم})|[red](ليس لديك أسهم)[/red]}",
+  "ARROW.description": "يمكن رمي السهام بالبطاقات لـ[gold]اختراق[/gold] هدف.{ShowArrowCount: | {ArrowCount}|}",
+  "ARROW.missing.description": "هو الآن [gold]مخترق[/gold] في هدف. اهجم على العدو لـ[gold]انتزاعه[/gold].{ShowArrowCount: | {ArrowCount}|}",
+  "ARROW.title": "سهم",
+  "CHO_MELODY.description": "يُفعَّل إذا لعبت بطاقة «تشو» هذا الدور.",
+  "CHO_MELODY.title": "لحن تشو",
+  "DREAD_ROTATION.description": "في [gold]السلسلة المتعاقبة[/gold]، كل فوز ينقلك شخصيةً واحدة إلى اليمين.\nوتُسجَّل الانتصارات في سلسلة منفصلة، ولا تُحتسب بعد الآن ضمن سلاسل الشخصيات الفردية.",
+  "DREAD_ROTATION.title": "سلسلة متعاقبة",
+  "KI_MELODY.description": "يُفعَّل إذا لعبت بطاقة «الكي» هذا الدور.",
+  "KI_MELODY.title": "لحن الكي",
+  "TAROT.description": "بطاقات فريدة ذات تأثيرات خاصة.",
+  "TAROT.title": "تاروت",
+  "WAH_MELODY.description": "يُفعَّل إذا لعبت بطاقة «واه» هذا الدور.",
+  "WAH_MELODY.title": "لحن واه"
+}

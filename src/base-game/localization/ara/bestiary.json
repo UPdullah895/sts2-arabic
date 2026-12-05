@@ -1,0 +1,7 @@
+{
+  "EVENTS.title": "الأحداث",
+  "MODE.viewActions": "عرض الأفعال",
+  "MODE.viewStats": "عرض الإحصائيات",
+  "QUOTE_PLACEHOLDER": "[red][i](حوار الشخصية لم يُكتب بعد)[/i][/red]",
+  "STATS.layout": "المواجهات: [blue]{total}[/blue]\nالقتلات: [green]{kills}[/green]\nالوفيات: [red]{deaths}[/red]\nمعدل الفوز: [gold]{winrate}%[/gold]"
+}

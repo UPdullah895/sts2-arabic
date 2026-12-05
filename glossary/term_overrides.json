@@ -1,0 +1,106 @@
+{
+  "_meta": {
+    "about": "قرارات مصطلحات ملزمة، تُطبَّق على جدول ara الرسمي عبر tools/apply_terms.py. أعد تشغيلها بعد كل تحديث للعبة.",
+    "game_version": "0.114.0",
+    "decisions": [
+      {
+        "term": "Orb",
+        "ar": "جرم",
+        "from": "جرم (رسمي)",
+        "why": "قرار المستخدم: نبقى على المصطلح الرسمي"
+      },
+      {
+        "term": "Soul",
+        "ar": "روح",
+        "from": "طيف (رسمي)",
+        "why": "الطيف = الشبح؛ الأصل Soul. يبقى «طيف» حيث يعني Specter/Apparition/Spectral"
+      },
+      {
+        "term": "Upgrade",
+        "ar": "طوّر",
+        "from": "رقِّ/طوّر (مختلط رسميًا)",
+        "why": "قرار المستخدم: توحيد الفعل على «طوّر» والاسم «ترقية»"
+      },
+      {
+        "term": "Forge",
+        "ar": "صقل",
+        "from": "شكّل/اصنع (مختلط رسميًا)",
+        "why": "قرار المستخدم: الفعل هو صقل السلاح بالنار؛ والبطاقة التعريفية الرسمية أصلًا تقول «صقل»"
+      }
+    ],
+    "skipped": [
+      "powers.json:SOUL_WITHER.* — مفاتيح موجودة في العربية فقط ولا مقابل إنجليزي لها (بقايا قديمة)، لا تُلمس"
+    ]
+  },
+  "tables": {
+    "cards.json": {
+      "CAPTURE_SPIRIT.description": "يفقد العدو {Damage:diff()} صحة.\nأضف {Cards:diff()} [gold]{Cards:plural:روحًا|أرواحًا}[/gold] إلى [gold]كومة السحب[/gold].",
+      "DEVOUR_LIFE.description": "كلما لعبت [gold]روحًا[/gold]، [gold]استدعِ[/gold] {DevourLifePower:diff()}.",
+      "DIRGE.description": "[gold]استدعِ[/gold] {Summon:diff()} X مرات.\nأضف X [gold]{IfUpgraded:show:أرواح+|أرواح}[/gold] إلى [gold]كومة السحب[/gold].",
+      "GLIMPSE_BEYOND.description": "يضيف جميع اللاعبين {Cards:diff()} [gold]{Cards:plural:روحًا|أرواحًا}[/gold] إلى [gold]كومات سحبهم[/gold].",
+      "GRAVE_WARDEN.description": "اكسب {Block:diff()} [gold]درعًا[/gold].\nأضف [gold]روحًا[/gold] إلى [gold]كومة السحب[/gold].",
+      "HAUNT.description": "كلما لعبت [gold]روحًا[/gold]، يفقد عدو عشوائي {HpLoss:diff()} صحة.",
+      "REAVE.description": "ألحق {Damage:diff()} ضررًا.\nأضف [gold]{IfUpgraded:show:روح+|روح}[/gold] إلى [gold]كومة السحب[/gold].",
+      "SEANCE.description": "حوّل بطاقة في [gold]كومة السحب[/gold] إلى [gold]روح[/gold].",
+      "SEANCE.title": "تحويل الروح",
+      "SEVERANCE.description": "ألحق {Damage:diff()} ضررًا.\nأضف [gold]روحًا[/gold] إلى [gold]كومة السحب[/gold] و[gold]اليد[/gold] و[gold]كومة المهملات[/gold].",
+      "SOUL.title": "روح",
+      "SOUL_STORM.description": "ألحق {CalculatedDamage:diff()} ضررًا.\nتُلحق {ExtraDamage:diff()} ضررًا إضافيًا عن كل [gold]روح[/gold] في [gold]كومة الاستهلاك[/gold].",
+      "SOUL_STORM.title": "عاصفة الأرواح",
+      "BEAT_INTO_SHAPE.description": "ألحق {Damage:diff()} ضررًا.\n[gold]اصقل[/gold] {CalculatedForge:diff()}.\n[gold]يصقل[/gold] {CalculationExtra:diff()} إضافية عن كل مرة أخرى أصبت فيها العدو هذا الدور.",
+      "BIG_BANG.description": "اسحب {Cards:diff()} {Cards:plural:بطاقة|بطاقات}.\nاكسب {Energy:energyIcons()}.\nاكسب {Stars:starIcons()}.\n[gold]اصقل[/gold] {Forge:diff()}.",
+      "BULWARK.description": "اكسب {Block:diff()} درعًا.\n[gold]اصقل[/gold] {Forge:diff()}.",
+      "CONQUEROR.description": "[gold]اصقل[/gold] {Forge:diff()}.\nتُلحق النصل السيادي ضررًا مضاعفًا بالعدو هذا الدور.",
+      "FURNACE.description": "في بداية دورك، [gold]اصقل[/gold] {Forge:diff()}.",
+      "HAMMER_TIME.description": "كلما [gold]صقلت[/gold]، [gold]يصقل[/gold] جميع الحلفاء أيضًا.",
+      "REFINE_BLADE.description": "[gold]اصقل[/gold] {Forge:diff()}.\nفي الدور التالي، اكسب {Energy:energyIcons()}.",
+      "SEEKING_EDGE.description": "[gold]اصقل[/gold] {Forge:diff()}.\nأصبح النصل السيادي الآن يُلحق ضررًا لجميع الأعداء.",
+      "SPOILS_OF_BATTLE.description": "[gold]اصقل[/gold] {Forge:diff()}.\nاسحب {Cards:diff()} {Cards:plural:بطاقة|بطاقات}.",
+      "SUMMON_FORTH.description": "[gold]اصقل[/gold] {Forge:diff()}.\nضع النصل السيادي في يدك من أي مكان.",
+      "THE_SMITH.description": "[gold]اصقل[/gold] {Forge:diff()}.",
+      "WROUGHT_IN_WAR.description": "ألحق {Damage:diff()} ضررًا.\n[gold]اصقل[/gold] {Forge:diff()}.",
+      "BEAT_INTO_SHAPE.title": "صقل بالضرب"
+    },
+    "enchantments.json": {
+      "SOULS_POWER.title": "قوة الأرواح"
+    },
+    "encounters.json": {
+      "SOUL_NEXUS_ELITE.title": "ملتقى الأرواح",
+      "SOUL_FYSH_BOSS.title": "سمكة الأرواح"
+    },
+    "monsters.json": {
+      "KIN_PRIEST.moves.BEAM.title": "شعاع الأرواح",
+      "LAGAVULIN_MATRIARCH.moves.SOUL_SIPHON.title": "سحب الأرواح",
+      "SOUL_NEXUS.moves.SOUL_BURN.title": "حرق الأرواح",
+      "SOUL_NEXUS.name": "ملتقى الأرواح",
+      "SPECTRAL_KNIGHT.moves.SOUL_FLAME.title": "لهب الأرواح",
+      "SPECTRAL_KNIGHT.moves.SOUL_SLASH.title": "شق الأرواح",
+      "SOUL_FYSH.name": "سمكة الأرواح"
+    },
+    "potions.json": {
+      "POT_OF_GHOULS.description": "أضف [blue]{Cards}[/blue] [gold]{Cards:plural:روح|أرواح}[/gold] إلى [gold]يدك[/gold].",
+      "KINGS_COURAGE.description": "[gold]اصقل[/gold] [blue]{Forge}[/blue]."
+    },
+    "powers.json": {
+      "DEVOUR_LIFE_POWER.description": "كلما لعبت [gold]روحًا[/gold]، [gold]استدعِ[/gold] [blue]1[/blue].",
+      "DEVOUR_LIFE_POWER.smartDescription": "كلما لعبت [gold]روحًا[/gold]، [gold]استدعِ[/gold] [blue]{Amount}[/blue].",
+      "HAUNT_POWER.description": "كلما لعبت [gold]روحًا[/gold]، يفقد عدو عشوائي [blue]3[/blue] نقاط صحة.",
+      "HAUNT_POWER.smartDescription": "كلما لعبت [gold]روحًا[/gold]، يفقد عدو عشوائي [blue]{Amount}[/blue] نقاط صحة.",
+      "FURNACE_POWER.description": "في بداية دورك، [gold]اصقل[/gold] [blue]5[/blue].",
+      "FURNACE_POWER.smartDescription": "في بداية دورك، [gold]اصقل[/gold] [blue]{Amount}[/blue].",
+      "HAMMER_TIME_POWER.description": "كلما [gold]صقلت[/gold]، [gold]يصقل[/gold] جميع الحلفاء أيضاً.",
+      "HAMMER_TIME_POWER.smartDescription": "كلما [gold]صقلت[/gold]، [gold]يصقل[/gold] جميع الحلفاء أيضاً."
+    },
+    "relics.json": {
+      "FORGOTTEN_SOUL.title": "روح منسية",
+      "FUNERARY_MASK.description": "في بداية كل معركة، أضف [blue]{Cards}[/blue] [gold]{Cards:plural:روح|أرواح}[/gold] إلى [gold]كومة السحب[/gold].",
+      "FENCING_MANUAL.description": "في بداية كل معركة، [gold]اصقل[/gold] [blue]{Forge}[/blue]."
+    },
+    "epochs.json": {
+      "SILENT6_EPOCH.description": "كوابيس شبحية من [sine][purple]أرواح معذبة[/purple][/sine] تطارد [green]أراضي الضباب[/green].\n\nتأخذ على عاتقها مطاردة المطارد. وبعد اكتمال الصيد، تضع [green]أخواتها[/green] جمجمته على رأسها احتفالًا. انتهى الاحتفال."
+    },
+    "achievements.json": {
+      "CHARACTER_SKILL_REGENT1.description": "اصقل نصلًا سياديًا يبلغ ضرره 999 على الأقل."
+    }
+  }
+}

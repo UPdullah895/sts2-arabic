@@ -1,0 +1,13 @@
+{
+  "INPUT_SETTINGS.INPUT_TITLE.confirm": "تأكيد",
+  "INPUT_SETTINGS.INPUT_TITLE.select": "اختيار",
+  "INPUT_SETTINGS.KEYBOARD_ONLY_MODE_HEADER": "لوحة المفاتيح فقط",
+  "INPUT_SETTINGS.MOUSE_KEYBOARD_HEADER": "الفأرة ولوحة المفاتيح",
+  "INPUT_SETTINGS.STEAM_INPUT_NOT_DETECTED": "[red][b]لم يُكتشف Steam Input![/b][/red] إعادة تعيين أزرار اليد متاحة.",
+  "KEYBOARD_ONLY_MODE_DESCRIPTION": "يتيح لك لعب اللعبة دون فأرة، بلوحة المفاتيح وحدها! ويعرض أيضًا اختصارات المفاتيح في الواجهة.\n\nاضغط أي مفتاح اتجاه للدخول في وضع لوحة المفاتيح فقط.\nيُنصح به لمستخدمي الحواسيب المحمولة.",
+  "KEYBOARD_ONLY_MODE_DISABLED": "وضع لوحة المفاتيح فقط: مغلق",
+  "KEYBOARD_ONLY_MODE_ENABLED": "وضع لوحة المفاتيح فقط: مفعّل",
+  "KEYBOARD_ONLY_MODE_HEADER": "وضع لوحة المفاتيح فقط",
+  "LISTENING_INPUT": "جارٍ انتظار الإدخال...",
+  "TOAST_CANNOT_REMAP_INPUT": "لا يمكن تعيين إدخال لـ{Hotkey} من أجل {ControlType}."
+}

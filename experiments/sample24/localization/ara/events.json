@@ -1,0 +1,9 @@
+{
+  "ERROR.description": "وجدت خللًا! أبلغ عنه بزرّ «الملاحظات» في قائمة الإعدادات.",
+  "POTION_COURIER.pages.RANSACK.description": "لم تنجُ سوى جرعة واحدة.",
+  "ENDLESS_CONVEYOR.pages.INITIAL.options.OBSERVE_CHEF.description": "[gold]طوّر[/gold] بطاقة عشوائية في [gold]مجموعتك[/gold].",
+  "SELF_HELP_BOOK.pages.INITIAL.options.READ_ENTIRE_BOOK.description": "اختر قدرة لـ[gold]تحسينها[/gold] بـ[purple]{Enchantment3}[/purple] [blue]{Enchantment3Amount}[/blue].",
+  "DROWNING_BEACON.loss": "أُصيب {character} بالعمى بسبب [gold]{event}[/gold].",
+  "FAKE_MERCHANT.talk.foulPotion.line3": "لقد عبثت بالتاجر الخطأ، يا فتى.",
+  "MOCK_EVENT_MODEL.pages.INITIAL.description": "هذا حدث تجريبي."
+}

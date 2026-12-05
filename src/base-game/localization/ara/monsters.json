@@ -1,0 +1,22 @@
+{
+  "BYRDINE_MONSTER.moves.NOTHING.title": "لا شيء",
+  "BYRDINE_MONSTER.name": "بيرداين",
+  "GREMLIN_MERC.moves.GIMME_BLITZ.banter": "وااه — هذا [jitter]لا يملك نقودًا[/jitter]!",
+  "KIN_PRIEST.moves.BEAM.title": "شعاع الأرواح",
+  "LAGAVULIN_MATRIARCH.moves.SOUL_SIPHON.title": "سحب الأرواح",
+  "MYSTERIOUS_KNIGHT.moves.WAR_CHANT.title": "هتاف الحرب",
+  "QUEEN.moves.DREAD_INITIAL.title": "الرعب الأولي",
+  "ROCKET.moves.CALCULATING.title": "يحسب",
+  "ROCKET.moves.PRECISE_SMASH.title": "ضربة دقيقة",
+  "ROCKET.moves.ROCKET_CLAW.title": "مخلب صاروخي",
+  "SOUL_FYSH.name": "سمكة الأرواح",
+  "SOUL_NEXUS.moves.SOUL_BURN.title": "حرق الأرواح",
+  "SOUL_NEXUS.name": "ملتقى الأرواح",
+  "SPECTRAL_KNIGHT.moves.SOUL_FLAME.title": "لهب الأرواح",
+  "SPECTRAL_KNIGHT.moves.SOUL_SLASH.title": "شق الأرواح",
+  "TORCH_HEAD_AMALGAM.moves.STRONG_TACKLE.title": "اعتراض قوي",
+  "TUNNELER.moves.DIZZY.title": "دوار",
+  "TUNNELER.moves.FROM_BELOW.title": "من الأسفل",
+  "WUPPY.moves.NOTHING.title": "لا شيء",
+  "WUPPY.name": "وبّي"
+}

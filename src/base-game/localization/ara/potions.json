@@ -1,0 +1,12 @@
+{
+  "AMBERGRIS.description": "استعد صحة بمقدار [green]{HealPercent}%[/green] من الحد الأقصى لـ HP. وإذا استخدمتها في القتال، تحصل على دور إضافي.",
+  "AMBERGRIS.title": "العنبر",
+  "BOTTLED_SONG.description": "أضف إلى [gold]يدك[/gold] بطاقة عشوائية من «واه»، وأخرى من «تشو»، وثالثة من «الكي». تُلعب مجانًا هذا الدور.",
+  "BOTTLED_SONG.title": "أغنية معتّقة",
+  "CRYSTALLINE_EUPHORIA.description": "أضف [blue]{Cards}[/blue] [gold]بهجة[/gold] إلى [gold]يدك[/gold].\nاملأ [gold]يدك[/gold] بـ[gold]الأسى[/gold].",
+  "CRYSTALLINE_EUPHORIA.title": "نشوة بلّورية",
+  "KINGS_COURAGE.description": "[gold]اصقل[/gold] [blue]{Forge}[/blue].",
+  "POT_OF_GHOULS.description": "أضف [blue]{Cards}[/blue] [gold]{Cards:plural:روح|أرواح}[/gold] إلى [gold]يدك[/gold].",
+  "PRECISION_POTION.description": "اكسب [blue]{AimPower}[/blue] [gold]تصويب[/gold].",
+  "PRECISION_POTION.title": "جرعة الدقة"
+}

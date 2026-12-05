@@ -1,0 +1,17 @@
+{
+  "id": "ArabicPack_ExampleMod",
+  "name": "Arabic Pack — Example Mod",
+  "author": "abdullah",
+  "description": "Arabic translation pack for <ExampleMod>. Requires Arabic to be selected in game.",
+  "version": "0.1.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [
+    {
+      "id": "ExampleMod",
+      "min_version": "1.0.0"
+    }
+  ],
+  "affects_gameplay": false,
+  "min_game_version": "0.114.0"
+}

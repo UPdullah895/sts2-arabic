@@ -1,0 +1,315 @@
+{
+  "_meta": {
+    "about": "مصطلحات موحّدة لتعريب Slay the Spire 2. official = مأخوذ حرفيًا من جدول ara الرسمي داخل اللعبة؛ proposed = اجتهادنا ويحتاج مراجعة.",
+    "decisions_applied": "2026-12: Orb=جرم، Soul=روح، Upgrade=طوّر — مطبقة عبر glossary/term_overrides.json",
+    "game_version": "0.114.0",
+    "rule": "أي نص جديد يجب أن يستخدم هذه المصطلحات حرفيًا، وإلا رفضه tools/validate.py --strict"
+  },
+  "terms": {
+    "Act": {
+      "ar": "الفصل",
+      "note": "",
+      "status": "official"
+    },
+    "Ancient": {
+      "ar": "عتيق",
+      "note": "",
+      "status": "official"
+    },
+    "Ascension": {
+      "ar": "الصعود",
+      "note": "",
+      "status": "official"
+    },
+    "Attack": {
+      "ar": "هجوم",
+      "note": "نوع البطاقة",
+      "status": "official"
+    },
+    "Bane": {
+      "ar": "نقمة",
+      "note": "Ascender's Bane = عبء الصعود (رسمي)",
+      "status": "proposed"
+    },
+    "Beckon": {
+      "ar": "نداء",
+      "note": "",
+      "status": "official"
+    },
+    "Blitz": {
+      "ar": "اندفاع",
+      "note": "نمط جديد بلا ترجمة رسمية بعد",
+      "status": "proposed"
+    },
+    "Block": {
+      "ar": "درع",
+      "note": "",
+      "status": "official"
+    },
+    "Boss": {
+      "ar": "زعيم",
+      "note": "",
+      "status": "official"
+    },
+    "Card": {
+      "ar": "بطاقة",
+      "note": "",
+      "status": "official"
+    },
+    "Combat": {
+      "ar": "معركة",
+      "note": "",
+      "status": "official"
+    },
+    "Common": {
+      "ar": "شائع",
+      "note": "ندرة",
+      "status": "official"
+    },
+    "Curse": {
+      "ar": "عبء",
+      "note": "",
+      "status": "official"
+    },
+    "Deck": {
+      "ar": "المجموعة",
+      "note": "لا تستخدم «الرزمة» — الرسمي «المجموعة»",
+      "status": "official"
+    },
+    "Dexterity": {
+      "ar": "رشاقة",
+      "note": "",
+      "status": "official"
+    },
+    "Discard Pile": {
+      "ar": "كومة المهملات",
+      "note": "",
+      "status": "official"
+    },
+    "Dominion": {
+      "ar": "الهيمنة",
+      "note": "",
+      "status": "proposed"
+    },
+    "Draw Pile": {
+      "ar": "كومة السحب",
+      "note": "",
+      "status": "official"
+    },
+    "Dread": {
+      "ar": "رعب",
+      "note": "نمط جديد بلا ترجمة رسمية بعد",
+      "status": "proposed"
+    },
+    "Elite": {
+      "ar": "نخبة",
+      "note": "الرسمي: النخبة",
+      "status": "official"
+    },
+    "Enchant": {
+      "ar": "حسّن",
+      "note": "الاسم: تحسين",
+      "status": "official"
+    },
+    "Enemy": {
+      "ar": "العدو",
+      "note": "",
+      "status": "official"
+    },
+    "Energy": {
+      "ar": "طاقة",
+      "note": "",
+      "status": "official"
+    },
+    "Ethereal": {
+      "ar": "زائلة",
+      "note": "",
+      "status": "official"
+    },
+    "Exhaust": {
+      "ar": "استهلاك",
+      "note": "فعل: استهلك",
+      "status": "official"
+    },
+    "Exhaust Pile": {
+      "ar": "كومة الاستهلاك",
+      "note": "",
+      "status": "proposed"
+    },
+    "Frail": {
+      "ar": "هشاشة",
+      "note": "",
+      "status": "official"
+    },
+    "Gold": {
+      "ar": "ذهب",
+      "note": "",
+      "status": "official"
+    },
+    "HP": {
+      "ar": "HP",
+      "note": "لا تُترجم — تبقى لاتينية",
+      "status": "official"
+    },
+    "Hand": {
+      "ar": "اليد",
+      "note": "«في يدك»",
+      "status": "official"
+    },
+    "Impaled": {
+      "ar": "مخترق",
+      "note": "قرار المستخدم: مخترق (بلا تشكيل)",
+      "status": "decided"
+    },
+    "Innate": {
+      "ar": "فطرية",
+      "note": "",
+      "status": "official"
+    },
+    "Lobby": {
+      "ar": "ردهة",
+      "note": "",
+      "status": "official"
+    },
+    "Max HP": {
+      "ar": "الحد الأقصى لـ HP",
+      "note": "",
+      "status": "official"
+    },
+    "Merchant": {
+      "ar": "التاجر",
+      "note": "",
+      "status": "official"
+    },
+    "Multiplayer": {
+      "ar": "اللعب الجماعي",
+      "note": "",
+      "status": "official"
+    },
+    "Orb": {
+      "ar": "جرم",
+      "note": "قرار المستخدم: نبقى على المصطلح الرسمي (جرم/أجرام)",
+      "status": "decided"
+    },
+    "Pack": {
+      "ar": "حزمة",
+      "note": "",
+      "status": "official"
+    },
+    "Plating": {
+      "ar": "تصفيح",
+      "note": "",
+      "status": "official"
+    },
+    "Potion": {
+      "ar": "جرعة",
+      "note": "الجمع: جرعات",
+      "status": "official"
+    },
+    "Power": {
+      "ar": "قدرة",
+      "note": "نوع البطاقة",
+      "status": "official"
+    },
+    "Rare": {
+      "ar": "نادر",
+      "note": "ندرة",
+      "status": "official"
+    },
+    "Relic": {
+      "ar": "أثر",
+      "note": "الجمع: آثار",
+      "status": "official"
+    },
+    "Retain": {
+      "ar": "احتفاظ",
+      "note": "",
+      "status": "official"
+    },
+    "Reward": {
+      "ar": "مكافأة",
+      "note": "",
+      "status": "official"
+    },
+    "Ritual": {
+      "ar": "تراكم القوة",
+      "note": "",
+      "status": "official"
+    },
+    "Skill": {
+      "ar": "مهارة",
+      "note": "نوع البطاقة",
+      "status": "official"
+    },
+    "Slippery": {
+      "ar": "زَلِق",
+      "note": "",
+      "status": "official"
+    },
+    "Soul": {
+      "ar": "روح",
+      "note": "قرار المستخدم: يُستبدل «طيف» بـ«روح» في كل مفاتيح Soul؛ يبقى «طيف» للشبح وApparition وSpectral",
+      "status": "decided"
+    },
+    "Status": {
+      "ar": "حالة",
+      "note": "نوع البطاقة",
+      "status": "official"
+    },
+    "Streak": {
+      "ar": "سلسلة",
+      "note": "",
+      "status": "official"
+    },
+    "Strength": {
+      "ar": "قوة",
+      "note": "",
+      "status": "official"
+    },
+    "The Fool": {
+      "ar": "الأحمق",
+      "note": "قرار المستخدم: الأحمق كما في أوراق التاروت",
+      "status": "decided"
+    },
+    "Transform": {
+      "ar": "حوّل",
+      "note": "",
+      "status": "official"
+    },
+    "Turn": {
+      "ar": "دور",
+      "note": "",
+      "status": "official"
+    },
+    "Uncommon": {
+      "ar": "غير شائع",
+      "note": "ندرة",
+      "status": "official"
+    },
+    "Unplayable": {
+      "ar": "غير قابلة للعب",
+      "note": "",
+      "status": "official"
+    },
+    "Upgrade": {
+      "ar": "طوّر",
+      "note": "قرار المستخدم: توحيد الفعل على «طوّر»، والاسم «ترقية»",
+      "status": "decided"
+    },
+    "Vulnerable": {
+      "ar": "وَهن",
+      "note": "",
+      "status": "official"
+    },
+    "Weak": {
+      "ar": "ضَعْف",
+      "note": "",
+      "status": "official"
+    },
+    "Wither": {
+      "ar": "ذبول",
+      "note": "",
+      "status": "official"
+    }
+  }
+}

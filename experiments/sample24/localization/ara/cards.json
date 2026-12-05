@@ -1,0 +1,10 @@
+{
+  "SHADOW_SHIELD.description": "اكسب {Block:diff()} [gold]درعًا[/gold].\n[gold]وجّه[/gold] [gold]ظلامًا[/gold] واحدًا.",
+  "SEANCE.description": "حوّل بطاقة في [gold]كومة السحب[/gold] إلى [gold]روح[/gold].",
+  "FLANKING.description": "يتلقى العدو ضعف ضرر الهجوم من اللاعبين الآخرين هذا الدور.",
+  "BURST.description": "هذا الدور، تُلعب {Skills:plural:المهارة التالية|{:diff()} مهارات} مرة إضافية.",
+  "LEADING_STRIKE.description": "ألحق {Damage:diff()} ضررًا.\nأضف {Shivs:diff()} [gold]{Shivs:plural:شفرة|شفرات}[/gold] إلى [gold]يدك[/gold].",
+  "INVOKE.description": "في الدور القادم، [gold]استدعِ[/gold] {Summon:diff()} واكسب {Energy:energyIcons()}.",
+  "ENLIGHTENMENT.description": "اخفض تكلفة جميع البطاقات في [gold]يدك[/gold] إلى 1 هذا {IfUpgraded:show:القتال|الدور}.",
+  "DESPAIR.description": "لكل نقطة [gold]هلاك[/gold] تُلحقها، اكسب [gold]درعًا[/gold]."
+}

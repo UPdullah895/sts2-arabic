@@ -1,0 +1,9 @@
+{
+  "ORBIT_POWER.smartDescription": "كلما أنفقت {Energy:energyIcons()}، اكسب {Amount:energyIcons()}.",
+  "NEUROSURGE_POWER.description": "في بداية دورك، ألحق بنفسك [blue]3[/blue] من [gold]الهلاك[/gold].",
+  "NOXIOUS_FUMES_POWER.description": "في بداية دورك، ألحق [blue]2[/blue] من [gold]السم[/gold] بجميع الأعداء.",
+  "DEBILITATE_POWER.description": "يصبح [gold]الوَهن[/gold] و[gold]الضَعْف[/gold] ضعف الفعالية خلال [blue]2[/blue] دورين قادمين.",
+  "FOREGONE_CONCLUSION_POWER.smartDescription": "في الدور القادم، انقل [blue]{Amount}[/blue] بطاقات من [gold]كومة السحب[/gold] إلى [gold]يدك[/gold].",
+  "PAGESTORM_POWER.description": "كلما سحبت بطاقة [gold]زائلة[/gold]، اسحب [blue]1[/blue] بطاقة.",
+  "VICIOUS_POWER.smartDescription": "كلما ألحقت [gold]الوَهن[/gold]، اسحب [blue]{Amount}[/blue] {Amount:plural:بطاقة|بطاقات}."
+}

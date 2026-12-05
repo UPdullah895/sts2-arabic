@@ -1,0 +1,5 @@
+{
+  "GAME_MODE.blitz": "[green]اندفاع[/green]",
+  "GAME_MODE.dread": "[aqua]رعب[/aqua]",
+  "MAP_POINT_HISTORY.player_stats_no_gold": "[red]{HP}/{MaxHP} HP[/red]"
+}

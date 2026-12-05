@@ -1,0 +1,7 @@
+{
+  "FAILED_JOIN_FULL": "تعذّر انضمام {UserName}. (الردهة ممتلئة)",
+  "FAILED_JOIN_MOD_MISMATCH": "تعذّر انضمام {UserName}. (تعارض التعديلات)",
+  "FAILED_JOIN_PROGRESS": "تعذّر انضمام {UserName}. (هناك جولة جارية)",
+  "FAILED_JOIN_SAVE": "تعذّر انضمام {UserName}. (لم تنطلقا معًا)",
+  "FAILED_JOIN_VERSION": "تعذّر انضمام {UserName}. (تعارض إصدار اللعبة)"
+}

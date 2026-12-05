@@ -1,0 +1,12 @@
+{
+  "id": "ArabicBaseGame",
+  "name": "Arabic — Base Game Completion (تعريب أساس اللعبة)",
+  "author": "abdullah",
+  "description": "تعريب كامل للعبة Slay the Spire 2 على فرع public-beta: 7737 نصًا (100% من نصوص اللعبة)، يشمل الأحمق وبطاقاته والتاروت وأنماط اندفاع ورعب. يعمل فوق جدول ara الرسمي ويكمله دون استبداله.",
+  "version": "1.0.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false,
+  "min_game_version": "0.114.0"
+}

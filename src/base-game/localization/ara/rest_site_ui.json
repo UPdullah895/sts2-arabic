@@ -1,0 +1,9 @@
+{
+  "OPTION_CLONE.descriptionDisabled": "[red]لا توجد بطاقات أخرى بنسخ في مجموعتك.[/red]",
+  "OPTION_EVOLVE.description": "طوّر [gold]بيردبيب[/gold].",
+  "OPTION_EVOLVE.name": "تطوير",
+  "OPTION_MEND.description": "استعد {HasTarget:{Name}|شخصًا آخر} صحة بنسبة 30% من الحد الأقصى{HasTarget: ({Heal})|}.{ExtraText}",
+  "OPTION_RESTORE.description": "استعد لـ[gold]وبّي[/gold] كامل صحة HP.",
+  "OPTION_RESTORE.descriptionDisabled": "[red]وبّي بكامل صحته أصلًا.[/red]",
+  "OPTION_RESTORE.name": "استعادة"
+}

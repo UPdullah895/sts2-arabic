@@ -1,0 +1,9 @@
+{
+  "SHARE.description.other": "احفظ لقطة شاشة للخريطة كاملة لتشاركها مع أصدقائك.",
+  "SHARE.description.steam": "احفظ لقطة شاشة Steam للخريطة كاملة لتشاركها مع أصدقائك.",
+  "SHARE.title": "مشاركة",
+  "SHARE_POPUP.description": "[gold]حُفظت اللقطة في:[/gold]\n\n{path}",
+  "SHARE_POPUP.open": "فتح",
+  "SHARE_POPUP.title": "حُفظت اللقطة!",
+  "SHARE_TOAST.description.steam": "حُفظت اللقطة!"
+}
