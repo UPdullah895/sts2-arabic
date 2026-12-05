@@ -1,0 +1,18 @@
+{
+  "OPTION_BLEND.boss_limit": "لا يمكن تركيب أكثر من عشبة زعيم واحدة في الوقت نفسه؛ أزل العشبة المركّبة حاليًا أولًا.",
+  "OPTION_BLEND.collection_title": "مجموعة الأعشاب",
+  "OPTION_BLEND.description": "افتح كيس أعشابك لتركيبها أو تبديلها أو إزالتها.",
+  "OPTION_BLEND.done_button": "تم",
+  "OPTION_BLEND.free_count": "خلطات مجانية: {count}",
+  "OPTION_BLEND.name": "خلط البخور",
+  "OPTION_BLEND.slot_empty": "فارغ",
+  "OPTION_BLEND.tray_hint": "اسحب الأعشاب إلى الخانات لتركيبها أو تبديلها. اسحب عشبة مركّبة إلى المجموعة أدناه لإزالتها.",
+  "OPTION_BLEND.tray_title": "خلط البخور",
+  "OPTION_PRAY.description": "حوّل [green]الإيمان[/green] إلى [green]تسامي الذات[/green].",
+  "OPTION_PRAY.name": "صلاة",
+  "SPICE_VIEWER.close": "إغلاق",
+  "SPICE_VIEWER.collection": "كل الأعشاب",
+  "SPICE_VIEWER.description": "اعرض الأعشاب التي جمعتها في هذه الجولة.",
+  "SPICE_VIEWER.equipped": "الأعشاب المركّبة",
+  "SPICE_VIEWER.title": "مجموعة الأعشاب"
+}

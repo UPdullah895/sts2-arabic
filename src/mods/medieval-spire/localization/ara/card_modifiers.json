@@ -1,0 +1,9 @@
+{
+  "FATED_SHADOW_ESSENCE.hover": "هذه البطاقة دائمًا نسخة من آخر بطاقة لعبتها.",
+  "FATED_SHADOW_ESSENCE.title": "ظل مقدّر",
+  "GRAPPLING_HOOK_GIFT.description": "اسحب {Amount} {Amount:plural:بطاقة|بطاقات}.",
+  "GRAPPLING_HOOK_GIFT.title": "خطاف",
+  "SOFT_SHOES_GIFT.description": "اكسب {Amount:energyIcons()}.",
+  "SOFT_SHOES_GIFT.title": "حذاء ناعم",
+  "TENDER_CARE_HOARD.descriptionLine": "[gold]اكتناز[/gold]: تنقص تكلفة هذه البطاقة بمقدار {Stacks}."
+}

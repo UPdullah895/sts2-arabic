@@ -1,0 +1,16 @@
+{
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-BARD_CARD_POOL.description": "احصل على [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} من بطاقات الشاعر.",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-BARD_CARD_POOL.title": "بيج",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-PALADIN_CARD_POOL.description": "احصل على [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} من بطاقات الفارس المقدس.",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-PALADIN_CARD_POOL.title": "ذهبي",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-PLAGUE_DOCTOR_CARD_POOL.description": "احصل على [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} من بطاقات طبيب الطاعون.",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-PLAGUE_DOCTOR_CARD_POOL.title": "سماوي",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-SCHOLAR_CARD_POOL.description": "احصل على [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} من بطاقات العالمة.",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-SCHOLAR_CARD_POOL.title": "بنفسجي",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-THIEF_CARD_POOL.description": "احصل على [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات} من بطاقات السارق.",
+  "COLORFUL_PHILOSOPHERS.pages.INITIAL.options.CARD_POOL∴STS2MOD-THIEF_CARD_POOL.title": "أسود",
+  "STS2MOD-TEA_MASTER.pages.INITIAL.description": "تتعثر في كوخ خافت الإضاءة، فتجد نفسك وسط مكان هادئ جدًا يضم تنوعًا لا حدود له من الشاي.\n\nيشير الرجل بالداخل إلى تشكيلة من [green]أنواع الشاي[/green]، كل منها مكتوب عليه بعناية [gold]سعر فاخر[/gold].\n\nوبوصفك سارقًا، وأمام محتال كهذا، تعقد العزم على الفرار ومعك 200 من ذهبه.",
+  "STS2MOD-TEA_MASTER.pages.INITIAL.options.BONE_TEA.description": "ادفع [red]{BoneTeaCost}[/red] [gold]ذهبًا[/gold]، ثم افرّ ومعك 200 [gold]ذهب[/gold]. {BoneTeaDescription}",
+  "STS2MOD-TEA_MASTER.pages.INITIAL.options.EMBER_TEA.description": "ادفع [red]{EmberTeaCost}[/red] [gold]ذهبًا[/gold]، ثم افرّ ومعك 200 [gold]ذهب[/gold]. {EmberTeaDescription}",
+  "STS2MOD-TEA_MASTER.pages.INITIAL.options.TEA_OF_DISCOURTESY.description": "افرّ ومعك 200 [gold]ذهب[/gold]. {TeaOfDiscourtesyDescription}"
+}

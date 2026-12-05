@@ -1,0 +1,8 @@
+{
+  "HOLY_SMITE_MULTIPLIER.description": "[gold]القوة وغيرها من مكافآت الضرر تُطبَّق على الضرر الأساسي، لا الضرر النهائي.[/gold]",
+  "HOLY_SMITE_MULTIPLIER.title": "ضربة مقدسة",
+  "RELIC_REWARD.description": "أثر يمكنك الحصول عليه بعد الفوز بقتال.",
+  "RELIC_REWARD.title": "مكافأة أثر",
+  "UNKNOWN_ROOM.description": "عقدة خريطة مجهولة قد تؤدي إلى حدث أو قتال أو متجر أو كنز.",
+  "UNKNOWN_ROOM.title": "غرفة ؟"
+}
