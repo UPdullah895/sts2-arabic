@@ -1,0 +1,12 @@
+{
+  "id": "ArabicPack_PengoTarot",
+  "name": "تعريب Pengo's Tarot Enchantments",
+  "author": "abdullah",
+  "description": "تعريب عربي لمود Pengo's Tarot Enchantments (v1.5.13-b120114).",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}

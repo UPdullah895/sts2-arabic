@@ -1,0 +1,17 @@
+{
+  "FAESORCERESS-FAE_SORCERESS.aromaPrinciple": "[sine][purple]لا تنظر إلى التوليب.[/purple][/sine]",
+  "FAESORCERESS-FAE_SORCERESS.banter.alive.endTurnPing": "تسك تسك!",
+  "FAESORCERESS-FAE_SORCERESS.banter.dead.endTurnPing": "...",
+  "FAESORCERESS-FAE_SORCERESS.cardsModifierDescription": "ستظهر بطاقات الساحرة الجنّية الآن في المكافآت والمتاجر.",
+  "FAESORCERESS-FAE_SORCERESS.cardsModifierTitle": "بطاقات الساحرة الجنّية",
+  "FAESORCERESS-FAE_SORCERESS.description": "يوردل صغيرة مرحة.\nترافقها رفيقتها الجنّية، [gold]بيكس[/gold].",
+  "FAESORCERESS-FAE_SORCERESS.eventDeathPrevention": "ها! اليوردل لا يموتون، يا هذا.",
+  "FAESORCERESS-FAE_SORCERESS.goldMonologue": "أوووه، كم هو لامع!",
+  "FAESORCERESS-FAE_SORCERESS.possessiveAdjective": "لها",
+  "FAESORCERESS-FAE_SORCERESS.pronounObject": "إياها",
+  "FAESORCERESS-FAE_SORCERESS.pronounPossessive": "لها",
+  "FAESORCERESS-FAE_SORCERESS.pronounSubject": "هي",
+  "FAESORCERESS-FAE_SORCERESS.shortTitle": "الساحرة الجنّية",
+  "FAESORCERESS-FAE_SORCERESS.title": "الساحرة الجنّية",
+  "FAESORCERESS-FAE_SORCERESS.titleObject": "الساحرة الجنّية"
+}

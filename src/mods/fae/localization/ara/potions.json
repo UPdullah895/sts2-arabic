@@ -1,0 +1,9 @@
+{
+  "FAESORCERESS-FAIRY_POTION.description": "اكسب [blue]1[/blue] [gold]قوة الجنّ[/gold].",
+  "FAESORCERESS-FAIRY_POTION.title": "جرعة الجنّ",
+  "FAESORCERESS-SPARKLE_POTION.description": "أضف [blue]2[/blue] [gold]شرارة[/gold] إلى [gold]يدك[/gold].",
+  "FAESORCERESS-SPARKLE_POTION.title": "ماء اللمعان",
+  "FAESORCERESS-TRANSFORM_POTION.description": "[gold]حوّل[/gold] أي عدد من البطاقات في [gold]يدك[/gold].",
+  "FAESORCERESS-TRANSFORM_POTION.selectionScreenPrompt": "اختر أي عدد من البطاقات [gold]لتحويلها[/gold].",
+  "FAESORCERESS-TRANSFORM_POTION.title": "إكسير متطاير"
+}

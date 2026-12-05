@@ -1,0 +1,22 @@
+{
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.aromaPrinciple": "[sine][color=#D62000]...احمِ... انسج... اقطع السلاسل...[/color][/sine]",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.banter.alive.endTurnPing": "عجّل.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.banter.dead.endTurnPing": "...",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.cardsModifierDescription": "ستظهر بطاقات هورنت الآن في المكافآت والمتاجر.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.cardsModifierTitle": "بطاقات هورنت",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.defeatMessage": "هُزمت. لكن هالونست ما زالت تنتظر.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.description": "أميرة هالونست وحاميتها، حاملة الإبرة.\nتجمع الحرير بالهجمات لتطلق مهارات قوية.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.eventDeathPrevention": "ما زالت هذه الأرض تحتاجني... لا يمكنني أن أسقط.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.flavor": "أميرة هالونست الغامضة وحاميتها، تشهر إبرة فتاكة وحريرًا في القتال.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.goldMonologue": "[sine]بهذه المسبحات... ربما مسنًّا أفضل لإبرتي...[/sine]",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.possessiveAdjective": "لها",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.pronounObject": "إياها",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.pronounPossessive": "لها",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.pronounSubject": "هي",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.selectMessage": "اشقّ طريقك بالحرير والإبرة.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.shortTitle": "هورنت",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.title": "هورنت",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.titleObject": "هورنت",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.unlockText": "العب جولة واحدة بـ[pink]{Prerequisite}[/pink] لفتح هذه الشخصية.",
+  "HORNET_MOD_CHARACTER_HORNET_MOD_CHARACTER.victoryMessage": "انتصار! حامية هالونست تنتصر."
+}
