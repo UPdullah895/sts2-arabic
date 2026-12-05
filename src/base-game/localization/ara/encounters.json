@@ -4,7 +4,5 @@
   "BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER.loss": "{character} قُتل بطريقة ما على يد [gold]{encounter}[/gold]؟؟؟",
   "BATTLEWORN_DUMMY_EVENT_V2_ENCOUNTER.title": "دمية متهالكة",
   "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER.loss": "{character} قُتل بطريقة ما على يد [gold]{encounter}[/gold]؟؟؟",
-  "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER.title": "دمية متهالكة",
-  "SOUL_FYSH_BOSS.title": "سمكة الأرواح",
-  "SOUL_NEXUS_ELITE.title": "ملتقى الأرواح"
+  "BATTLEWORN_DUMMY_EVENT_V3_ENCOUNTER.title": "دمية متهالكة"
 }

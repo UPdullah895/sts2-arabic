@@ -18,9 +18,12 @@ import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DECISIONS = os.path.join(ROOT, "glossary", "term_overrides.json")
-VANILLA_EN = os.path.join(ROOT, "build", "vanilla", "eng")
-VANILLA_AR = os.path.join(ROOT, "build", "vanilla", "ara")
-PACK = os.path.join(ROOT, "src", "base-game", "localization", "ara")
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+import branchlib
+BRANCH = branchlib.branch_from_argv()
+VANILLA_EN = os.path.join(branchlib.BRANCHES, BRANCH, "eng")
+VANILLA_AR = os.path.join(branchlib.BRANCHES, BRANCH, "ara")
+PACK = os.path.join(ROOT, "src", "style", "localization", "ara")
 
 
 def main():
@@ -33,7 +36,7 @@ def main():
         eng = {}
         ara = {}
         for name, store in (("eng", eng), ("ara", ara)):
-            path = os.path.join(ROOT, "build", "vanilla", name, table)
+            path = os.path.join(branchlib.BRANCHES, BRANCH, name, table)
             if os.path.exists(path):
                 with open(path, encoding="utf-8") as fh:
                     store.update(json.load(fh))

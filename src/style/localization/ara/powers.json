@@ -1,0 +1,18 @@
+{
+  "CHAINS_OF_BINDING_POWER.title": "سلاسل التقييد",
+  "DEVOUR_LIFE_POWER.description": "كلما لعبت [gold]روحًا[/gold]، [gold]استدعِ[/gold] [blue]1[/blue].",
+  "DEVOUR_LIFE_POWER.smartDescription": "كلما لعبت [gold]روحًا[/gold]، [gold]استدعِ[/gold] [blue]{Amount}[/blue].",
+  "DISINTEGRATION_POWER.title": "تحلّل",
+  "FURNACE_POWER.description": "في بداية دورك، [gold]اصقل[/gold] [blue]5[/blue].",
+  "FURNACE_POWER.smartDescription": "في بداية دورك، [gold]اصقل[/gold] [blue]{Amount}[/blue].",
+  "GUARDED_POWER.title": "محروس",
+  "HAMMER_TIME_POWER.description": "كلما [gold]صقلت[/gold]، [gold]يصقل[/gold] جميع الحلفاء أيضاً.",
+  "HAMMER_TIME_POWER.smartDescription": "كلما [gold]صقلت[/gold]، [gold]يصقل[/gold] جميع الحلفاء أيضاً.",
+  "HAUNT_POWER.description": "كلما لعبت [gold]روحًا[/gold]، يفقد عدو عشوائي [blue]3[/blue] نقاط صحة.",
+  "HAUNT_POWER.smartDescription": "كلما لعبت [gold]روحًا[/gold]، يفقد عدو عشوائي [blue]{Amount}[/blue] نقاط صحة.",
+  "PILLAR_OF_CREATION_POWER.title": "عمود الخلق",
+  "SIC_EM_POWER.title": "هيّجهم",
+  "SPEEDSTER_POWER.title": "سريع",
+  "TANK_POWER.title": "جاذب الضرر",
+  "WELL_LAID_PLANS_POWER.title": "خطط محكمة"
+}

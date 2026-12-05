@@ -118,6 +118,51 @@ def archive(mod_id, manifest):
     print(f"  -> {os.path.relpath(target, ROOT)}")
 
 
+def build_bundle(branch):
+    """Merge every pack under src/mods/ into one 'install everything' pack."""
+    mods_root = os.path.join(SRC, "mods")
+    if not os.path.isdir(mods_root):
+        return None
+    merged = {}
+    sources = 0
+    for pack in sorted(os.listdir(mods_root)):
+        loc = os.path.join(mods_root, pack, "localization", "ara")
+        if not os.path.isdir(loc):
+            continue
+        sources += 1
+        for path in sorted(os.listdir(loc)):
+            if path.endswith(".json"):
+                with open(os.path.join(loc, path), encoding="utf-8") as fh:
+                    merged.setdefault(path, {}).update(json.load(fh))
+    if not merged:
+        return None
+    mod_id = "ArabicModsBundle"
+    out = os.path.join(BUILD, mod_id)
+    if os.path.isdir(out):
+        shutil.rmtree(out)
+    os.makedirs(out)
+    files = [(f"{mod_id}/localization/ara/{t}", json.dumps(v, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8"))
+             for t, v in merged.items()]
+    sts2pck.write_pck(os.path.join(out, mod_id + ".pck"), files)
+    manifest = {
+        "id": mod_id,
+        "name": f"Arabic — Mod Packs Bundle ({sources} mods)",
+        "author": "abdullah",
+        "description": "كل حزم تعريب المودات في مود واحد. ثبّت هذا إن أردت كل شيء، أو ثبّت حزمة كل مود على حدة.",
+        "version": game_version(branch),
+        "min_game_version": game_version(branch),
+        "has_pck": True, "has_dll": False, "dependencies": [],
+        "affects_gameplay": False,
+    }
+    with open(os.path.join(out, mod_id + ".json"), "w", encoding="utf-8") as fh:
+        json.dump(manifest, fh, ensure_ascii=False, indent=2)
+        fh.write("\n")
+    verify(out, mod_id, [(p, b"") for p, _ in files])
+    archive(mod_id, manifest)
+    print(f"bundle: {sources} mod packs, {len(files)} tables")
+    return mod_id
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     install = "--install" in sys.argv
@@ -162,6 +207,8 @@ def main():
                 shutil.rmtree(dest)
             shutil.copytree(os.path.join(BUILD, mod_id), dest)
             print(f"installed -> {dest}")
+    if "--bundle" in sys.argv:
+        build_bundle(branch)
     print(f"built {len(built)} pack(s)")
 
 

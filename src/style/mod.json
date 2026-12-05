@@ -1,0 +1,12 @@
+{
+  "id": "ArabicStyle",
+  "name": "Arabic — Style & Terminology (اختياري)",
+  "author": "abdullah",
+  "description": "تصحيحات مصطلحات اختيارية فوق التعريب الرسمي: فصل Channel/Evoke، توحيد Forge=اصقل، Soul=روح. لا تُثبّتها إن أردت نص اللعبة الرسمي كما هو.",
+  "version": "0.0.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false,
+  "min_game_version": "0.114.0"
+}
