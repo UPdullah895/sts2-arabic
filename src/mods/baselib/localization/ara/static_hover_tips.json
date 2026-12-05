@@ -16,7 +16,7 @@
   "BASELIB-REFUND.smartTitle": "استرداد {Refund}",
   "BASELIB-REFUND.title": "استرداد",
   "BASELIB-SCRY.description": "انظر إلى أعلى [blue]X[/blue] بطاقات في [gold]كومة السحب[/gold]. يمكنك التخلص من أي منها.",
-  "BASELIB-SCRY.smartDescription": "انظر إلى أعلى {Scry:plural:بطاقة|[blue]{Scry:diff()}[/blue] بطاقات} في [gold]كومة السحب[/gold]. يمكنك التخلص من {Scry:plural:البطاقة|أي منها}.",
+  "BASELIB-SCRY.smartDescription": "انظر إلى أعلى {الاستبصار:plural:بطاقة|[blue]{Scry:diff()}[/blue] بطاقات} في [gold]كومة السحب[/gold]. يمكنك التخلص من {Scry:plural:البطاقة|أي منها}.",
   "BASELIB-SCRY.smartTitle": "استبصار {Scry}",
   "BASELIB-SCRY.title": "استبصار"
 }
