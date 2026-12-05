@@ -1,0 +1,20 @@
+{
+  "RANDOM_SPIRE_SETTINGS.ancientReplaceRate.description": "احتمال (بالنسبة المئوية) أن يُستبدل خيار من الخيارات الأصلية لأحد القدماء بأحد آثار شخصيات هذا المود. القيمة 0 تعطّل الاستبدال كله. يتطلب إعادة التشغيل. في اللعب الجماعي يسري إعداد المضيف على الجميع.",
+  "RANDOM_SPIRE_SETTINGS.ancientReplaceRate.label": "معدل استبدال القدماء",
+  "RANDOM_SPIRE_SETTINGS.cardReplaceRate.description": "احتمال (بالنسبة المئوية) أن تُستبدل مكافأة بطاقة لها نسخة معكوسة بتلك النسخة. القيمة 0 تعطّل الاستبدال كله وتمنع تسجيل البطاقات المعكوسة. يتطلب إعادة التشغيل. في اللعب الجماعي يسري إعداد المضيف على الجميع.",
+  "RANDOM_SPIRE_SETTINGS.cardReplaceRate.label": "معدل استبدال البطاقات",
+  "RANDOM_SPIRE_SETTINGS.content.title": "المحتوى",
+  "RANDOM_SPIRE_SETTINGS.description": "تُطبَّق التغييرات بعد إعادة تشغيل اللعبة.",
+  "RANDOM_SPIRE_SETTINGS.enableAncientExtensions.description": "أضف خيارات هذا المود إلى القدماء مثل نيو. يتطلب إعادة التشغيل. في اللعب الجماعي يسري إعداد المضيف على الجميع.",
+  "RANDOM_SPIRE_SETTINGS.enableAncientExtensions.label": "تفعيل إضافات القدماء",
+  "RANDOM_SPIRE_SETTINGS.enableEventExtensions.description": "سجّل الأحداث التي يضيفها هذا المود (الصنم الذهبي، المغامر الميت، …) والخيارات الإضافية لأحداث اللعبة الأصلية. يتطلب إعادة التشغيل.",
+  "RANDOM_SPIRE_SETTINGS.enableEventExtensions.label": "تفعيل توسعة الأحداث",
+  "RANDOM_SPIRE_SETTINGS.enableMultiplayerCards.description": "سجّل بطاقات هذا المود التي تظهر في اللعب الجماعي فقط. يتطلب إعادة التشغيل.",
+  "RANDOM_SPIRE_SETTINGS.enableMultiplayerCards.label": "تفعيل توسعة بطاقات اللعب الجماعي",
+  "RANDOM_SPIRE_SETTINGS.enableSts1Bosses.description": "أضف زعماء Slay the Spire 1 من هذا المود (زعيم الهلام، الحارس، البطل، آكل الوقت، المستيقظ) إلى مجمّع زعماء كل فصل. عند التعطيل لن تصادفهم. يتطلب إعادة التشغيل. في اللعب الجماعي يسري إعداد المضيف على الجميع.",
+  "RANDOM_SPIRE_SETTINGS.enableSts1Bosses.label": "تفعيل زعماء STS1",
+  "RANDOM_SPIRE_SETTINGS.sync.popupBody": "لم يصل إعداد جلسة Random Spire من المضيف إلى {count} من اللاعبين بعد. انتظر قليلًا ثم حاول مجددًا. إذا لم ينجح الأمر أبدًا، فتأكد من أن الجميع يستخدم الإصدار نفسه من Random Spire وRitsuLib.",
+  "RANDOM_SPIRE_SETTINGS.sync.popupOk": "حسنًا",
+  "RANDOM_SPIRE_SETTINGS.sync.popupTitle": "لم تتم مزامنة الإعدادات بعد",
+  "RANDOM_SPIRE_SETTINGS.title": "Random Spire"
+}

@@ -1,0 +1,9 @@
+{
+  "OPTION_RANDOM_SPIRE_HYPERPLASIA.description": "[gold]أزل[/gold] بطاقة تحمل الاسم نفسه الذي تحمله بطاقة [gold]فرط النمو[/gold]، ثم تكتسب تلك البطاقة طبقة من [gold]إعادة اللعب[/gold].",
+  "OPTION_RANDOM_SPIRE_HYPERPLASIA.descriptionDisabled": "[red]لا توجد في مجموعتك بطاقة قابلة للإزالة تحمل الاسم نفسه.[/red]",
+  "OPTION_RANDOM_SPIRE_HYPERPLASIA.name": "فرط النمو",
+  "OPTION_RANDOM_SPIRE_HYPERPLASIA.selectionScreenPrompt": "اختر بطاقة تخضع لفرط النمو",
+  "OPTION_RANDOM_SPIRE_TOKE.description": "[gold]أزل[/gold] [blue]1[/blue] بطاقة من [gold]مجموعتك[/gold].",
+  "OPTION_RANDOM_SPIRE_TOKE.descriptionDisabled": "[red]لا توجد بطاقات قابلة للإزالة في مجموعتك.[/red]",
+  "OPTION_RANDOM_SPIRE_TOKE.name": "تدخين"
+}

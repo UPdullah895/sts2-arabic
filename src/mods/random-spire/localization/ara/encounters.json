@@ -1,0 +1,14 @@
+{
+  "BATTLEWORN_DUMMY_EVENT_V4_ENCOUNTER.loss": "{character} قُتل بطريقة ما على يد [gold]{encounter}[/gold]؟؟؟",
+  "BATTLEWORN_DUMMY_EVENT_V4_ENCOUNTER.title": "دمية متهالكة",
+  "RANDOM_SPIRE_ENCOUNTER_AWAKENED_ONE_ENCOUNTER.loss": "محا [gold]{encounter}[/gold] {character} من الوجود.",
+  "RANDOM_SPIRE_ENCOUNTER_AWAKENED_ONE_ENCOUNTER.title": "المستيقظ",
+  "RANDOM_SPIRE_ENCOUNTER_CHAMP_ENCOUNTER.loss": "صرع نصل [gold]{encounter}[/gold] {character}.",
+  "RANDOM_SPIRE_ENCOUNTER_CHAMP_ENCOUNTER.title": "البطل",
+  "RANDOM_SPIRE_ENCOUNTER_GUARDIAN_ENCOUNTER.loss": "سحق [gold]{encounter}[/gold] {character}.",
+  "RANDOM_SPIRE_ENCOUNTER_GUARDIAN_ENCOUNTER.title": "الحارس",
+  "RANDOM_SPIRE_ENCOUNTER_SLIME_BOSS_ENCOUNTER.loss": "غمر [gold]{encounter}[/gold] {character}.",
+  "RANDOM_SPIRE_ENCOUNTER_SLIME_BOSS_ENCOUNTER.title": "زعيم الوحل",
+  "RANDOM_SPIRE_ENCOUNTER_TIME_EATER_ENCOUNTER.loss": "نفد وقت {character} أمام [gold]{encounter}[/gold].",
+  "RANDOM_SPIRE_ENCOUNTER_TIME_EATER_ENCOUNTER.title": "آكل الزمن"
+}

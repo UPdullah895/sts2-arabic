@@ -1,0 +1,19 @@
+{
+  "RANDOM_SPIRE_ENCHANTMENT_BARB.description": "تكتسب هذه البطاقة [gold]استهلاك[/gold]. عند اللعب، اكسب [blue]{ThornsPower}[/blue] [gold]أشواكًا[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_BARB.extraCardText": "اكسب [blue]{ThornsPower}[/blue] [gold]أشواكًا[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_BARB.title": "شوكة",
+  "RANDOM_SPIRE_ENCHANTMENT_ENCORE.description": "العب هذه البطاقة [blue]{Times}[/blue] مرة إضافية.",
+  "RANDOM_SPIRE_ENCHANTMENT_ENCORE.title": "إعادة الأداء",
+  "RANDOM_SPIRE_ENCHANTMENT_HYPERPLASIA.description": "يمكن لهذه البطاقة أن تخضع لفرط التنسج في [gold]مواقع الراحة[/gold]: أزل بطاقة تحمل الاسم نفسه، ثم تكتسب هذه البطاقة طبقة من [gold]إعادة اللعب[/gold].{Times:cond:>0? ([gold]إعادة اللعب[/gold] الحالية: [blue]{}[/blue])|}",
+  "RANDOM_SPIRE_ENCHANTMENT_HYPERPLASIA.title": "فرط التنسج",
+  "RANDOM_SPIRE_ENCHANTMENT_INHERENT.description": "تكتسب [gold]فطرية[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_INHERENT.title": "متأصل",
+  "RANDOM_SPIRE_ENCHANTMENT_INSTINCT_OLD.description": "تنقص تكلفة هذه البطاقة بمقدار [blue]1[/blue].",
+  "RANDOM_SPIRE_ENCHANTMENT_INSTINCT_OLD.title": "غريزة (قديمة)",
+  "RANDOM_SPIRE_ENCHANTMENT_REENACT.description": "كلما لعبت هذه البطاقة، ضع بطاقة من [gold]كومة المهملات[/gold] في [gold]يدك[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_REENACT.extraCardText": "ضع بطاقة من [gold]كومة المهملات[/gold] في [gold]يدك[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_REENACT.selectionScreenPrompt": "اختر بطاقة لتضعها في يدك.",
+  "RANDOM_SPIRE_ENCHANTMENT_REENACT.title": "إعادة التمثيل",
+  "RANDOM_SPIRE_ENCHANTMENT_TEZCATARAS_FLAME.description": "عند اللعب، اكسب [blue]{Block}[/blue] [gold]درعًا[/gold]، وتكتسب هذه البطاقة [gold]أبدية[/gold].",
+  "RANDOM_SPIRE_ENCHANTMENT_TEZCATARAS_FLAME.title": "لهب Tezcatara"
+}
