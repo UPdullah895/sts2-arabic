@@ -3,3 +3,5 @@ dist/
 __pycache__/
 *.pyc
 .venv/
+workshop/*/content/
+workshop/uploader/

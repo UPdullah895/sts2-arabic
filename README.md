@@ -27,6 +27,18 @@
 2. افتح قائمة اللغة **مع استمرار الضغط على Ctrl أو Alt**.
 3. ستظهر «العربية» — اخترها (تُطبّق بعد إعادة تشغيل القائمة الرئيسية).
 
+## الروابط
+
+- **GitHub**: https://github.com/UPdullah895/sts2-arabic
+- **Steam Workshop**: https://steamcommunity.com/sharedfiles/filedetails/?id=3851128345
+  (حاليًا **خاص/مخفي** حتى المراجعة، يُفتح بعد التأكد)
+
+رقم عنصر الورشة محفوظ في `workshop/ArabicBaseGame/mod_id.txt`، وسكربت الرفع:
+
+```bash
+cd workshop/uploader && ./ModUploader upload -w ../ArabicBaseGame
+```
+
 ## التركيب
 
 ```
