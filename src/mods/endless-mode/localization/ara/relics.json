@@ -1,0 +1,20 @@
+{
+  "HORRIBLE_TROPHY.description": "عند الحصول عليه، أضف [blue]1[/blue] [red]أسير[/red] إلى مجموعتك. وكل نسخة لاحقة تضيف [blue]1[/blue] [red]أسير[/red] أيضًا.",
+  "HORRIBLE_TROPHY.flavor": "إن أطلت النظر، شنقك مع الباقين.",
+  "HORRIBLE_TROPHY.title": "الكأس المرعب",
+  "MIMIC_INFESTATION.description": "تصبح غرف الكنوز في الفصول اللاحقة معارك نخبة. ومعارك النخبة لم تعد تُسقط آثارًا.",
+  "MIMIC_INFESTATION.flavor": "كل غطاء يخفي الآن أسنانًا.",
+  "MIMIC_INFESTATION.title": "غزو المحاكيات",
+  "MUZZLE.description": "لم تعد تستطيع زيادة الصحة القصوى. والعلاج الذي تتلقاه [red]يُنصَّف[/red].",
+  "MUZZLE.flavor": "يشتدّ حين يصبح التنفس أهم ما يكون.",
+  "MUZZLE.title": "الكِمام",
+  "PLAGUE_SHIELD.description": "تكسب الوحوش [blue]{Percent}%[/blue] صحة قصوى وصدًّا وعلاجًا إضافيًا. كل رصّة [blue]1[/blue] إضافية تضيف [blue]{Percent}%[/blue] أخرى.",
+  "PLAGUE_SHIELD.flavor": "ثقيل بما يكفي لصدّ الزمن نفسه.",
+  "PLAGUE_SHIELD.title": "درع الطاعون",
+  "PLAGUE_SPEAR.description": "تلحق الوحوش [blue]{Percent}%[/blue] ضرر هجوم إضافيًا. كل رصّة [blue]1[/blue] إضافية تضيف [blue]{Percent}%[/blue] أخرى.",
+  "PLAGUE_SPEAR.flavor": "رأسه يتذكّر كل حلقة.",
+  "PLAGUE_SPEAR.title": "رمح الطاعون",
+  "TIME_MAZE.description": "لا يمكنك لعب أكثر من [blue]15[/blue] بطاقة في كل دور.",
+  "TIME_MAZE.flavor": "الدرب يواصل التقدم. خطواتك لا.",
+  "TIME_MAZE.title": "متاهة الزمن"
+}

@@ -1,0 +1,13 @@
+{
+  "MAXHPSIZEMOD-FLAT_SIZE_CALCULATION.hover.desc": "تفعيل هذا يجعل المود يحسب الزيادة بشكل ثابت (الانتقال من 80 صحة قصوى ابتدائية إلى 90 يزيد حجمك 10 بالمئة). وتركه دون تفعيل يجعل الحساب بالطريقة الأصلية معتمدًا على صحتك القصوى الابتدائية (الانتقال من 80 إلى 90 يزيد حجمك بمقدار |80 - 90| / 80 = 0.125 أي 12.5 بالمئة).",
+  "MAXHPSIZEMOD-FLAT_SIZE_CALCULATION.title": "حساب الحجم الثابت",
+  "MAXHPSIZEMOD-MAXIMUM_SIZE.hover.desc": "يحدد الحد الأعلى لمقياس اللاعب.",
+  "MAXHPSIZEMOD-MAXIMUM_SIZE.title": "الحجم الأقصى",
+  "MAXHPSIZEMOD-MINIMUM_SIZE.hover.desc": "يحدد الحد الأدنى لمقياس اللاعب.",
+  "MAXHPSIZEMOD-MINIMUM_SIZE.title": "الحجم الأدنى",
+  "MAXHPSIZEMOD-SIZE_CHANGE_INTENSITY.hover.desc": "يحدد مضاعف أي تغيّر في الحجم يسببه المود. أنصح بإبقائه عند 1x.",
+  "MAXHPSIZEMOD-SIZE_CHANGE_INTENSITY.title": "شدة تغيّر الحجم",
+  "MAXHPSIZEMOD-SIZE_CHANGE_SPEED.hover.desc": "يحدد مضاعف سرعة حدوث تغيّرات الحجم. أنصح بإبقائه عند 1x.",
+  "MAXHPSIZEMOD-SIZE_CHANGE_SPEED.title": "سرعة تغيّر الحجم",
+  "MAXHPSIZEMOD.mod_title": "Player Size Tied to Max Hp"
+}

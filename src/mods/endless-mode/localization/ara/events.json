@@ -1,0 +1,18 @@
+{
+  "ENDLESS_MODE.config.horrible_trophy": "منح الكأس المرعب",
+  "ENDLESS_MODE.config.mimic": "منح غزو المحاكيات",
+  "ENDLESS_MODE.config.muzzle": "منح الكِمام",
+  "ENDLESS_MODE.config.note": "تؤثر في الحلقات اللانهائية القادمة فقط. في اللعب الجماعي تُستخدم إعدادات المضيف. يُمنح رمح الطاعون ودرع الطاعون دائمًا.",
+  "ENDLESS_MODE.config.plague_shield": "مكافأة درع الطاعون",
+  "ENDLESS_MODE.config.plague_spear": "مكافأة رمح الطاعون",
+  "ENDLESS_MODE.config.plague_tooltip": "تُحفظ في آثار الطاعون عند بدء الحلقة اللانهائية التالية. القيمة 0% تبقي الرصّات دون تصعيد إضافي.",
+  "ENDLESS_MODE.config.time_maze": "منح متاهة الزمن",
+  "ENDLESS_MODE.config.title": "إعدادات الوضع اللانهائي",
+  "ENDLESS_MODE.config.tooltip": "عند التعطيل، لن تمنح الحلقات القادمة هذا الأثر في طبقة مكافأته.",
+  "ENDLESS_MODE.enter.description": "ابدأ الحلقة اللانهائية {loop}. عُد إلى الفصل الأول. اكسب [gold]رمح الطاعون[/gold] و[gold]درع الطاعون[/gold]{optional_reward}.",
+  "ENDLESS_MODE.enter.optional.horrible_trophy": "، و[gold]الكأس المرعب[/gold]",
+  "ENDLESS_MODE.enter.optional.mimic": "، و[gold]غزو المحاكيات[/gold]",
+  "ENDLESS_MODE.enter.optional.muzzle": "، و[gold]الكِمام[/gold]",
+  "ENDLESS_MODE.enter.optional.time_maze": "، و[gold]متاهة الزمن[/gold]",
+  "ENDLESS_MODE.enter.title": "ادخل الوضع اللانهائي"
+}

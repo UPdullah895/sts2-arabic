@@ -1,0 +1,12 @@
+{
+  "IMPORT_VANILLA_SAVES-EXPORT_BUTTON.label": "تصدير الملف الشخصي المعدّل",
+  "IMPORT_VANILLA_SAVES-EXPORT_CONFIRM_POPUP.confirm": "تصدير",
+  "IMPORT_VANILLA_SAVES-EXPORT_CONFIRM_POPUP.description": "اضغط أحد الأزرار أدناه لاختيار الملف الأصلي الذي تريد التصدير إليه.\n\n\n\nستفقد كل البيانات في [gold]ملف الحفظ غير المعدّل {VanillaProfile}[/gold]، وستُستبدل ببيانات [gold]ملف الحفظ المعدّل {ModdedProfile}[/gold].\n\n[red]لا يمكن التراجع عن هذا.[/red]",
+  "IMPORT_VANILLA_SAVES-EXPORT_CONFIRM_POPUP.exporting": "جارٍ تصدير الحفظ",
+  "IMPORT_VANILLA_SAVES-EXPORT_CONFIRM_POPUP.title": "تصدير ملف الحفظ المعدّل {ModdedProfile}؟",
+  "IMPORT_VANILLA_SAVES-IMPORT_BUTTON.label": "استيراد الملف الشخصي",
+  "IMPORT_VANILLA_SAVES-IMPORT_CONFIRM_POPUP.confirm": "استيراد",
+  "IMPORT_VANILLA_SAVES-IMPORT_CONFIRM_POPUP.description": "اضغط أحد الأزرار أدناه لاختيار الملف الأصلي الذي تريد الاستيراد منه.\n\n\n\nستفقد كل البيانات في [gold]ملف الحفظ المعدّل {TargetId}[/gold]، وستُستبدل ببيانات [gold]ملف الحفظ غير المعدّل {SourceId}[/gold].\n\n[red]لا يمكن التراجع عن هذا.[/red]",
+  "IMPORT_VANILLA_SAVES-IMPORT_CONFIRM_POPUP.importing": "جارٍ استيراد الحفظ",
+  "IMPORT_VANILLA_SAVES-IMPORT_CONFIRM_POPUP.title": "استيراد من ملف الحفظ {SourceId}؟"
+}

@@ -1,0 +1,10 @@
+{
+  "HOLDYOURTURN-POTION_INTERRUPTS_TURN_END.hover.desc": "عندما يستخدم لاعب آخر جرعة تؤثر فيك، تُعامل كأنك كسبت طاقة إضافية أو سحب بطاقة: يُقفل زر إنهاء الدور، وفي اللعب الجماعي يُلغى إنهاء دورك السابق.",
+  "HOLDYOURTURN-POTION_INTERRUPTS_TURN_END.title": "الجرعات تقاطع إنهاء الدور",
+  "HOLDYOURTURN-SMART_MODE.hover.desc": "تجريبي: يعلّق حماية إنهاء الدور مؤقتًا عندما لا تملك بطاقات قابلة للعب في يدك ولا جرعات تمنح طاقة أو بطاقات إضافية.\nساعد في تحسين هذه الفحوص عبر تعليقات الورشة.",
+  "HOLDYOURTURN-SMART_MODE.title": "الوضع الذكي",
+  "HOLDYOURTURN-TURN_HOLD_TIME.hover.desc": "كلما كسبت طاقة إضافية أو سحب بطاقة إضافيًا، يُقفل زر إنهاء الدور للمدة المحددة هنا.",
+  "HOLDYOURTURN-TURN_HOLD_TIME.sliderFormat": "{0:0.0} ث",
+  "HOLDYOURTURN-TURN_HOLD_TIME.title": "مدة تعليق الدور",
+  "HOLDYOURTURN.mod_title": "Hold Your Turn"
+}

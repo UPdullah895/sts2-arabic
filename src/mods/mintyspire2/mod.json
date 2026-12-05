@@ -1,0 +1,12 @@
+{
+  "id": "ArabicPack_MintySpire2",
+  "name": "تعريب Minty Spire 2",
+  "author": "abdullah",
+  "description": "تعريب عربي لمود Minty Spire 2 (v1.3.2). يعمل فوق التعريب الرسمي للعبة.",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}

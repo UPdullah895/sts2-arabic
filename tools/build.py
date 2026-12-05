@@ -192,7 +192,15 @@ def main():
                     "the game changed under the translation: fix the Arabic, then re-record")
             raise SystemExit(f"build stopped — {hint} (or pass --no-verify to override)")
     args = [a for a in args if a != branch]
-    packs = args or sorted(p for p in os.listdir(SRC) if os.path.isdir(os.path.join(SRC, p)))
+    mods_root = os.path.join(SRC, "mods")
+    mod_packs = []
+    if os.path.isdir(mods_root) and ("--mods" in sys.argv or "--bundle" in sys.argv):
+        mod_packs = [os.path.join("mods", p) for p in sorted(os.listdir(mods_root))
+                     if os.path.exists(os.path.join(mods_root, p, "mod.json"))]
+    packs = args or [p for p in sorted(os.listdir(SRC))
+                     if os.path.isdir(os.path.join(SRC, p))
+                     and os.path.exists(os.path.join(SRC, p, "mod.json"))]
+    packs = packs + mod_packs
     built = []
     for pack in packs:
         print(f"[{pack}]  (game {branch}, version {game_version(branch)})")

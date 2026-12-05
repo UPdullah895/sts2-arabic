@@ -1,0 +1,12 @@
+{
+  "id": "ArabicPack_EndlessMode",
+  "name": "تعريب Endless Mode",
+  "author": "abdullah",
+  "description": "تعريب عربي لمود Endless Mode (0.4.6). يعمل فوق التعريب الرسمي للعبة.",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}
