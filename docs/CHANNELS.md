@@ -13,9 +13,9 @@
 | Into the Spireverse | Shadowfall-Team/IntoTheSpireverse | PR #313 مفتوح |
 | LittleWizard | wsl114514/LittleWizard | PR #477 مفتوح + تعليق تواصل |
 | Ancients Awakened | BubbleTanks/AncientsAwakened | PR #19 مفتوح |
-| The Hero Expansion | BlackHero20/TheHeroExpansionMod | فرع جاهز — يحتاج ضغطة |
-| Hold Your Turn | snoe1024/HoldYourTurn-StS2 | فرع جاهز — يحتاج ضغطة |
-| Quick Restart 2 | erasels/StS2-Quick-Restart | فرع جاهز — يحتاج ضغطة |
+| The Hero Expansion | BlackHero20/TheHeroExpansionMod | فرع جاهز — https://github.com/BlackHero20/TheHeroExpansionMod/compare/master...UPdullah895:arabic-localization?expand=1 |
+| Hold Your Turn | snoe1024/HoldYourTurn-StS2 | فرع جاهز — https://github.com/snoe1024/HoldYourTurn-StS2/compare/main...UPdullah895:arabic-localization?expand=1 |
+| Quick Restart 2 | erasels/StS2-Quick-Restart | فرع جاهز — https://github.com/erasels/StS2-Quick-Restart/compare/main...UPdullah895:arabic-localization?expand=1 |
 | The Flaw | ThatSoloTaco/sts2-flaw-character | مؤجل (نسخة مبكّرة، حوار فقط) |
 
 **تُضاف تلقائيًا:** ARAM Extra وEndless Mode لمطوّرهما نفسه (Natsuki) — يُذكران في رسالة ARAM.
