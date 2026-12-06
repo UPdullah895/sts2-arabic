@@ -1,0 +1,14 @@
+{
+  "FLAW_ENCAPSULATION_FTUE_CAPTION": "لكل جرم خانة بطاقة",
+  "FLAW_ENCAPSULATION_FTUE_CONFIRM": "فهمت!",
+  "FLAW_ENCAPSULATION_FTUE_DESCRIPTION": "[gold]التغليف[/gold] يضع بطاقة في [gold]خانة البطاقة[/gold] المقابلة تحت خانة الجرم.\n\nعند [gold]إطلاق[/gold] الجرم الذي فوقها، تُلعب البطاقة التي تحتها أيضًا و[gold]تُستهلك[/gold].\n\nإذا امتلأت جميع خانات البطاقات، فإن [gold]تغليف[/gold] بطاقة أخرى يعيد أقدمها إلى أعلى [gold]كومة السحب[/gold].",
+  "FLAW_ENCAPSULATION_FTUE_TITLE": "تلميح: التغليف",
+  "FLAW_ERRORORB_FTUE_CAPTION": "عنصر نائب مؤقت بانتظار الاستبدال",
+  "FLAW_ERRORORB_FTUE_CONFIRM": "فهمت!",
+  "FLAW_ERRORORB_FTUE_DESCRIPTION": "[gold]أجرام الخطأ[/gold] تمتلك [gold]التكميم[/gold]. تعتمد على الخانات الفارغة، ولا تدفع الأجرام الموجودة أو تزيحها أبدًا.\n\nعندما يدخل نوع آخر من الأجرام الخانة التي يشغلها أحدها، [gold]يُطلق[/gold] جرم الخطأ ويمنح [gold]تصحيحه[/gold] المخزّن لجرم متاح.\n\nإذا لم توجد خانات فارغة، [gold]يُطلق[/gold] فورًا جرم [gold]الخطأ[/gold] الموجّه حديثًا.\n\nيمكن اعتبار [gold]التصحيح[/gold] ببساطة [gold]تركيزًا[/gold] لجرم واحد.\n\nإذا اكتُسب [gold]تصحيح[/gold] دون تحديد جرم متاح لاستلامه، يُخزَّن في [gold]خانة الاحتياط[/gold] المثلثة إلى يسار خانات الأجرام.",
+  "FLAW_ERRORORB_FTUE_TITLE": "تلميح: جرم الخطأ",
+  "FLAW_PARASITISM_FTUE_CAPTION": "امتصّ أولًا، ثم أعِد لاحقًا",
+  "FLAW_PARASITISM_FTUE_CONFIRM": "فهمت!",
+  "FLAW_PARASITISM_FTUE_DESCRIPTION": "المخلوق الذي لديه [gold]تطفل[/gold] يفقد صحة بمقدار [gold]تطفله[/gold] في بداية دوره، ثم يستعيد المقدار نفسه في نهاية دوره. لا يتناقص التطفل من تلقاء نفسه.\n\nقد لا يكون اكتساب [gold]التطفل[/gold] خلال دورك أمرًا سيئًا بعد كل شيء...\n\nلا يستطيع الأعداء استعادة صحة من [gold]التطفل[/gold] أكثر من الضرر الذي ألحقه [gold]التطفل[/gold] السابق.",
+  "FLAW_PARASITISM_FTUE_TITLE": "تلميح: التطفل"
+}

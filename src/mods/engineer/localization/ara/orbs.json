@@ -1,0 +1,11 @@
+{
+  "THEENGINEER-LAND_MINE_ORB.description": "جرم: ينفجر عندما ينوي عدو الهجوم، فيمنح [gold]درعًا[/gold] ويطبّق [gold]زيتًا[/gold] على جميع الأعداء.\nكلما [gold]صرفت[/gold] [gold]مادة[/gold]، زاد ما يطبّقه هذا الجرم من [gold]الزيت[/gold] بالمقدار نفسه.",
+  "THEENGINEER-LAND_MINE_ORB.smartDescription": "[gold]مستمر:[/gold] إذا نوى عدو الهجوم، [gold]أطلق[/gold] نفسه.\n[gold]الإطلاق:[/gold] اكسب [blue]{Passive}[/blue] درعًا. طبّق [blue]{Evoke}[/blue] [gold]زيتًا[/gold] على جميع الأعداء.\nكلما [gold]صرفت[/gold] [gold]مادة[/gold]، زاد ما يطبّقه هذا الجرم من [gold]الزيت[/gold] بالمقدار نفسه.",
+  "THEENGINEER-LAND_MINE_ORB.title": "اللغم الأرضي",
+  "THEENGINEER-MINER_ORB.description": "جرم: [gold]ينتج[/gold] [blue]1[/blue] في بداية دورك.",
+  "THEENGINEER-MINER_ORB.smartDescription": "[gold]مستمر:[/gold] في بداية دورك، [gold]أنتج[/gold] [blue]{Passive}[/blue].\n[gold]الإطلاق:[/gold] [gold]أنتج[/gold] [blue]{Evoke}[/blue].",
+  "THEENGINEER-MINER_ORB.title": "عامل المنجم",
+  "THEENGINEER-TURRET_ORB.description": "جرم: [gold]يصرف[/gold] [gold]مادة[/gold] ليلحق ضررًا بأعداء عشوائيين.",
+  "THEENGINEER-TURRET_ORB.smartDescription": "[gold]مستمر:[/gold] في نهاية الدور، [gold]اصرف[/gold] 1: ألحق [blue]{Passive}[/blue] ضررًا بعدو عشوائي.\n[gold]الإطلاق:[/gold] ألحق [blue]{Evoke}[/blue] ضررًا بعدو عشوائي.",
+  "THEENGINEER-TURRET_ORB.title": "المدفع"
+}

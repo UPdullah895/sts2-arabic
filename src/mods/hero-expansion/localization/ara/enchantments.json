@@ -1,0 +1,21 @@
+{
+  "THEHEROEXPANSION-ADVANTAGEOUS.description": "في أول مرة تلعب فيها هذه البطاقة في هذه المعركة، اكسب {Amount:energyIcons()}.",
+  "THEHEROEXPANSION-ADVANTAGEOUS.extraCardText": "اكسب {Amount:energyIcons()}.",
+  "THEHEROEXPANSION-ADVANTAGEOUS.title": "مفيد",
+  "THEHEROEXPANSION-DREAMY.description": "كلما لعبت هذه البطاقة، أضف نسخة منها إلى [gold]كومة المهملات[/gold].",
+  "THEHEROEXPANSION-DREAMY.title": "حالم",
+  "THEHEROEXPANSION-GOLDEN_RATIO.description": "كلما أنهيت دورك ولديك {Energy:energyIcons()} على الأقل، العب هذه البطاقة من أي مكان في [gold]مجموعتك[/gold] خارج [gold]كومة الاستهلاك[/gold].",
+  "THEHEROEXPANSION-GOLDEN_RATIO.title": "النسبة الذهبية",
+  "THEHEROEXPANSION-INFECTED.description": "[gold]حسّن[/gold] البطاقات المجاورة لهذه بتعويذة [purple]العدوى[/purple] طوال هذه المعركة.\nتكسب البطاقات المصابة [blue]5%[/blue] ضررًا و[gold]درعًا[/gold] عن كل بطاقة مصابة في [gold]مجموعتك[/gold].{InCombat:\n[blue](زيادة {InfectedPercent:diff()}%)[/blue]|}",
+  "THEHEROEXPANSION-INFECTED.title": "العدوى",
+  "THEHEROEXPANSION-JUMPSCARE.description": "عند لعب هذه البطاقة، اقتل كل عدو لا يقل [gold]هلاكه[/gold] عن صحته.",
+  "THEHEROEXPANSION-JUMPSCARE.title": "فزعة",
+  "THEHEROEXPANSION-PURE_HORROR.description": "ألحق ضررًا إضافيًا بنسبة [blue]100%[/blue]، لكن اخسر [blue]1[/blue] من الحد الأقصى لـ HP.",
+  "THEHEROEXPANSION-PURE_HORROR.extraCardText": "اخسر 1 من الحد الأقصى لـ HP.",
+  "THEHEROEXPANSION-PURE_HORROR.title": "رعب خالص",
+  "THEHEROEXPANSION-RAVENOUS.description": "عند لعب هذه البطاقة، [gold]أطلق[/gold] جرمك الأيسر.",
+  "THEHEROEXPANSION-RAVENOUS.title": "نهم",
+  "THEHEROEXPANSION-ROYAL.description": "عند لعب هذه البطاقة، اكسب {Stars:starIcons()}.",
+  "THEHEROEXPANSION-ROYAL.extraCardText": "اكسب {Stars:starIcons()}.",
+  "THEHEROEXPANSION-ROYAL.title": "ملكي"
+}

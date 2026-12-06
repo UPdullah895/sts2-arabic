@@ -110,6 +110,36 @@ ARAM هو الأهم: ٤٧٨ ألف مشترك، ٤١١٠ نصًا، ٩ لغات
 قاعدة المصطلحات المصححة: **Block = درع** (كان «الصد» في المسودة الأولى؛ الرسمي يستخدم «درع»
 في 176 موضعًا مقابل 5). صُحّح في كل الحزم.
 
+## حالة التنفيذ
+
+| المود | نصوص | الحالة |
+|---|---:|---|
+| Downfall | 3527 | ✅ |
+| ARAM: Mayhem | 2055 | ✅ |
+| Medieval Spire | 1864 | ✅ |
+| Acts of Hallownest | 1673 | ✅ |
+| Into the Spireverse | 1450 | ✅ |
+| Random Spire | 1368 | ✅ |
+| Multiplayer Expanded | 1073 | ✅ |
+| The Queen | 1013 | ✅ |
+| Watcher | 714 | ✅ |
+| Guida's Card Expansion | 638 | ✅ |
+| LittleWizard | 635 | ✅ |
+| Hornet | 627 | ✅ |
+| Pengo's Tarot | 510 | ✅ |
+| The Fae Sorceress | 497 | ✅ |
+| Ancients Awakened | 451 | ✅ |
+| The Hero Expansion | 439 | ✅ |
+| The Engineer | 416 | ✅ |
+| The Flaw | 416 | ✅ |
+| ARAM Extra + Watcher Pack | 334 | ✅ |
+| BaseLib | 109 | ✅ (طلب سحب #447) |
+| Endless / Minty / Player Size / Hold / Quick Restart | 86 | ✅ |
+| Minty Spire 2 | 25 | ✅ (طلب سحب #67) |
+| **المجموع** | **19895** | **26 حزمة** |
+
+قاعدة المصطلحات المصححة: **Block = درع**، **Curse = عبء** (الرسمي).
+
 ## ما لا يستحق
 
 - مودات التأثيرات البصرية بلا نصوص (Better Animation، 3D Card Effects).

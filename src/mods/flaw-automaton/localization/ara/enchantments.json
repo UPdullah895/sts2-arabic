@@ -1,0 +1,5 @@
+{
+  "FLAW_CLIPBOARD.description": "تكتسب هذه البطاقة [gold]احتفاظًا[/gold] و[gold]استهلاكًا[/gold].\nعند لعبها، اختر بطاقة في [gold]يدك[/gold] وحسّنها بـ[purple]حافظة[/purple] لهذه المعركة.",
+  "FLAW_CLIPBOARD.extraCardText": "حافظة.",
+  "FLAW_CLIPBOARD.title": "حافظة"
+}

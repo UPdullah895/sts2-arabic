@@ -1,0 +1,18 @@
+{
+  "THEENGINEER-CHARGE_MAX.description": "#عند *صرف *المادة، تكسب هذه البطاقة *شحنة. حين تبلغ *شحنتها القصوى، يتفعّل تأثير *شحنها في المرة التالية التي تُلعب فيها، ويُنفق *شحنها.",
+  "THEENGINEER-CHARGE_MAX.title": "الشحن",
+  "THEENGINEER-CONSUME.description": "#*استهلك [blue]{Consume}[/blue] {Consume:plural:بطاقة *مادة|بطاقات *مادة} من *يدك، لتفعيل تأثير إضافي.",
+  "THEENGINEER-CONSUME.title": "صرف {Consume}",
+  "THEENGINEER-CONSUMEALL.description": "#*استهلك *المادة من *يدك، لتفعيل تأثير إضافي.",
+  "THEENGINEER-CONSUMEALL.title": "صرف",
+  "THEENGINEER-FIRE.description": "#*إطلاق *النار يجعل *المدفع يلحق ضرر تأثيره الخامل.",
+  "THEENGINEER-FIRE.title": "إطلاق النار",
+  "THEENGINEER-PRODUCE.description": "#أنشئ [blue]{Produce}[/blue] {Produce:plural:*صفيحة* *حديد*|*صفائح* *حديد*} في *يدك.",
+  "THEENGINEER-PRODUCE.title": "إنتاج {Produce}",
+  "THEENGINEER-PRODUCEALL.description": "#*أنشئ *صفيحة *حديد في *يدك.",
+  "THEENGINEER-PRODUCEALL.title": "إنتاج",
+  "THEENGINEER-STOCK.description": "#يشير *المخزون إلى *يدك، ثم *كومة *السحب، ثم *كومة *المهملات بهذا الترتيب تحديدًا.",
+  "THEENGINEER-STOCK.title": "المخزون",
+  "THEENGINEER_MATERIAL_COUNTER.description": "[gold]المادة[/gold] يمكن لبطاقات أخرى أن [gold]تصرفها[/gold].\n\nفي [gold]كومة السحب[/gold]: [blue]{draw}[/blue]\nفي [gold]اليد[/gold]: [blue]{hand}[/blue]\nفي [gold]كومة المهملات[/gold]: [blue]{discard}[/blue]",
+  "THEENGINEER_MATERIAL_COUNTER.title": "المادة"
+}

@@ -1,0 +1,17 @@
+{
+  "CARD_ORB.description": "تُغلَّف البطاقات في هذه الخانات. عند [gold]إطلاق[/gold] الجرم الذي فوقها، تُلعب هذه البطاقة و[gold]تُستهلك[/gold].",
+  "CARD_ORB.title": "خانة البطاقة",
+  "CURRENT_ORB.description": "جرم: يتفاعل مع الانتقال بين الخانات بإلحاق ضرر بجميع الأعداء.",
+  "CURRENT_ORB.smartDescription": "[gold]القدرة السلبية:[/gold] كلما انتقل هذا الجرم خانة واحدة، ألحق [blue]{Passive}[/blue] ضررًا بجميع الأعداء.\n[gold]الإطلاق:[/gold] ألحق [blue]{Evoke}[/blue] ضررًا بجميع الأعداء.",
+  "CURRENT_ORB.title": "تيار",
+  "ERROR_ORB.description": "[gold]تكميم[/gold]\nجرم: يخزّن [gold]تصحيحًا[/gold]. عند [gold]إطلاقه[/gold]، اكسب [gold]درعًا[/gold] وامنح [gold]تصحيحه[/gold] المخزّن لأحدث جرم وُجّه.",
+  "ERROR_ORB.smartDescription": "[gold]تكميم[/gold]\n[gold]القدرة السلبية:[/gold] في نهاية الدور، خزّن [blue]{Passive}[/blue] [gold]تصحيحًا[/gold].\n[gold]الإطلاق:[/gold] اكسب [blue]{Evoke}[/blue] [gold]درعًا[/gold] وامنح [blue]{Evoke}[/blue] [gold]تصحيحًا[/gold] لأحدث جرم وُجّه.",
+  "ERROR_ORB.title": "خطأ",
+  "MOLTEN_ORB.description": "جرم: اكسب [gold]حيوية[/gold] بعد إلحاق ضرر هجوم.",
+  "MOLTEN_ORB.smartDescription": "[gold]القدرة السلبية:[/gold] كلما ألحقت ضرر هجوم، اكسب [blue]{Passive}[/blue] [gold]حيوية[/gold] عن كل ضربة بعد اكتمال ذلك الهجوم بالكامل.\n[gold]الإطلاق:[/gold] اكسب [blue]{Evoke}[/blue] [gold]حيوية[/gold].",
+  "MOLTEN_ORB.title": "منصهر",
+  "PLASMA_ORB.smartDescription": "[gold]القدرة السلبية:[/gold] في بداية الدور، اكسب {energyPrefix:energyIcons(1)}.\n[gold]الإطلاق:[/gold] اكسب {energyPrefix:energyIcons(2)}.\nلا تتأثر البلازما بـ[gold]التركيز[/gold] أو [gold]التصحيح[/gold]، ولا يمكن استهدافها بـ[gold]التصحيح[/gold].",
+  "SPORE_ORB.description": "جرم: يتفاعل مع القدرات السلبية لأجرام أخرى ليطبّق [gold]تطفلًا[/gold] على عدو عشوائي.",
+  "SPORE_ORB.smartDescription": "[gold]القدرة السلبية:[/gold] كلما فعّل جرم آخر قدرته السلبية، طبّق [blue]{Passive}[/blue] [gold]تطفلًا[/gold] على عدو عشوائي.\n[gold]الإطلاق:[/gold] طبّق [blue]{Evoke}[/blue] [gold]تطفلًا[/gold] على عدو عشوائي.",
+  "SPORE_ORB.title": "بوغ"
+}

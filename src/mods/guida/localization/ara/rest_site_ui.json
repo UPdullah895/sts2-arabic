@@ -1,0 +1,5 @@
+{
+  "OPTION_PET.description": "في بداية المعركة، استدعِ [blue]{Reinforce}[/blue] إضافيًا. ({LiftsLeft} متبقية)",
+  "OPTION_PET.descriptionDisabled": "لا يمكن مواصلة التدريب.",
+  "OPTION_PET.name": "تدريب"
+}

@@ -1,0 +1,10 @@
+{
+  "FLAW_THE_FUNCTION_POTION_ANTI_ARMOR_SOLVENT.description": "اقتل فورًا جميع الأعداء الذين يعادل [gold]تطفلهم[/gold] صحتهم الحالية أو يتجاوزها.\n\nلمرجان مزعج، أو قلوب، أو صرصور.",
+  "FLAW_THE_FUNCTION_POTION_ANTI_ARMOR_SOLVENT.title": "مذيب مضاد للدروع",
+  "FLAW_THE_FUNCTION_POTION_BATH_SOLUTION.description": "طبّق {FlawBreakdownPower} [gold]تفككًا[/gold] على جميع الأعداء.",
+  "FLAW_THE_FUNCTION_POTION_BATH_SOLUTION.title": "محلول الحمّام",
+  "FLAW_THE_FUNCTION_POTION_BUG_SOUP.description": "[gold]أطلق[/gold] جميع أجرامك، ثم [gold]وجّه[/gold] 3 [gold]أخطاء[/gold].",
+  "FLAW_THE_FUNCTION_POTION_BUG_SOUP.title": "حساء الحشرات",
+  "FLAW_THE_FUNCTION_POTION_ESSENCE_OF_LIFE.description": "ألحق بالهدف [gold]تطفلًا[/gold] يساوي 50% من صحته المفقودة.",
+  "FLAW_THE_FUNCTION_POTION_ESSENCE_OF_LIFE.title": "جوهر الحياة"
+}

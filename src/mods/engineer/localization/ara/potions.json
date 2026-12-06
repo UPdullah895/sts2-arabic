@@ -1,0 +1,8 @@
+{
+  "THEENGINEER-HOLMIUM_BREW.description": "#اسحب [blue]{Cards:diff()}[/blue] بطاقات. أضف [blue]3[/blue] *شحنات إلى جميع بطاقات *الشحن.",
+  "THEENGINEER-HOLMIUM_BREW.title": "شراب الهولميوم",
+  "THEENGINEER-MATERIAL_POTION.description": "#*أنتج* [blue]{Produce:diff()}[/blue].",
+  "THEENGINEER-MATERIAL_POTION.title": "جرعة المواد",
+  "THEENGINEER-OIL_CANISTER.description": "#ألحق [blue]{OilPower:diff()}[/blue] *زيتًا*.",
+  "THEENGINEER-OIL_CANISTER.title": "عبوة زيت"
+}

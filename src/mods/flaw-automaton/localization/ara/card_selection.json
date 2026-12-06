@@ -1,0 +1,4 @@
+{
+  "TO_ENCAPSULATE": "اختر بطاقة [gold]لتغليفها[/gold].",
+  "TO_ENCAPSULATE_MULTIPLE": "اختر [blue]{Amount}[/blue] {Amount:plural:بطاقة|بطاقات} [gold]لتغليفها[/gold]."
+}

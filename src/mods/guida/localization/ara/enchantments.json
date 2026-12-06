@@ -1,0 +1,23 @@
+{
+  "BACK_COVER.description": "في بداية المعركة، تكون هذه البطاقة في [gold]كومة المهملات[/gold].",
+  "BACK_COVER.extraCardText": "في بداية المعركة، تكون هذه البطاقة في [gold]كومة المهملات[/gold].",
+  "BACK_COVER.title": "غلاف خلفي",
+  "BEYOND.description": "تفقد هذه البطاقة [gold]استهلاك[/gold]. في نهاية دورك، إن كانت هذه البطاقة في [gold]كومة الاستهلاك[/gold]، فالعبها.",
+  "BEYOND.extraCardText": "في نهاية دورك، إن كانت هذه البطاقة في [gold]كومة الاستهلاك[/gold]، فالعبها.",
+  "BEYOND.title": "ما وراء",
+  "BOTTLED.description": "تكتسب [gold]فطرية[/gold].",
+  "BOTTLED.extraCardText": "",
+  "BOTTLED.title": "معبأة",
+  "COLD_SNAP.description": "بعد لعبها، [gold]وجّه[/gold] [gold]جرم[/gold] [gold]صقيع[/gold] واحدًا.",
+  "COLD_SNAP.extraCardText": "بعد لعبها، [gold]وجّه[/gold] [gold]جرم[/gold] [gold]صقيع[/gold] واحدًا.",
+  "COLD_SNAP.title": "موجة برد",
+  "CONCEALED_BLADE.description": "بعد لعبها، أضف [gold]شفرة[/gold] واحدة إلى [gold]يدك[/gold] واسحب بطاقة واحدة.",
+  "CONCEALED_BLADE.smartDescription": "بعد لعبها، أضف [gold]شفرة[/gold] واحدة إلى [gold]يدك[/gold] واسحب بطاقة واحدة.",
+  "CONCEALED_BLADE.title": "نصل خفي",
+  "IGNITE.description": "أضف [gold]استهلاكًا[/gold]. أول مرة تلعب فيها هذه البطاقة في كل معركة، تصبح تكلفتها 0.",
+  "IGNITE.extraCardText": "أول مرة تلعب فيها هذه البطاقة في كل معركة، تصبح تكلفتها 0.",
+  "IGNITE.title": "إشعال",
+  "THUNDERSTORM.description": "بعد لعبها، [gold]وجّه[/gold] [gold]جرم[/gold] [gold]برق[/gold] واحدًا.",
+  "THUNDERSTORM.extraCardText": "بعد لعبها، [gold]وجّه[/gold] [gold]جرم[/gold] [gold]برق[/gold] واحدًا.",
+  "THUNDERSTORM.title": "عاصفة رعدية"
+}

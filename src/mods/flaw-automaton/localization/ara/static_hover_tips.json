@@ -1,0 +1,22 @@
+{
+  "CORRECTION.description": "يزيد فعالية جرم واحد.",
+  "CORRECTION.title": "تصحيح",
+  "CORRECTION_OVERFLOW.description": "عندما تكسب [gold]تصحيحًا[/gold] دون جرم مستهدف، يُخزَّن ذلك [gold]التصحيح[/gold] هنا ويُمنح تلقائيًا لأول جرم متاح.",
+  "CORRECTION_OVERFLOW.title": "خانة احتياط",
+  "ENCAPSULATE.description": "ضع بطاقة في أول خانة بطاقة فارغة لديك.\nإذا امتلأت جميع الخانات، فضع البطاقة الأولى أعلى [gold]كومة السحب[/gold] لإفساح المجال.",
+  "ENCAPSULATE.title": "تغليف",
+  "EXTRA_ORB_CAPACITY.description": "يمكنك وضع جرم إضافي واحد في هذه الخانة.",
+  "EXTRA_ORB_CAPACITY.title": "سعة إضافية",
+  "FLAW_THE_FUNCTION_CARDPILE_ENCAPSULATED.description": "تضم البطاقات المغلّفة حاليًا في خانات البطاقات.",
+  "FLAW_THE_FUNCTION_CARDPILE_ENCAPSULATED.empty": "لا توجد بطاقات في خانات بطاقاتك.",
+  "FLAW_THE_FUNCTION_CARDPILE_ENCAPSULATED.title": "خانات البطاقات",
+  "INTEGRATION.description": "اقرأ تسلسل أجرامك في الاتجاه المحدد، ثم ادمج أول زوج متطابق مع القيم الأساسية لقدراتهما السلبية.\nإذا كانا [gold]بلازما[/gold]، ف[gold]أطلق[/gold] أحدهما بدلًا من ذلك.",
+  "INTEGRATION.title": "تكامل",
+  "PROCESS.description": "عند لعبها من يدك، [gold]غلّف[/gold] هذه البطاقة. يكتسب جرم [gold]البطاقة[/gold] المرتبط بها قدرة سلبية إضافية.",
+  "PROCESS.title": "معالجة",
+  "PSEUDORANDOM.description": "خلال المعركة، تعرض هذه البطاقة الجرم الذي [gold]ستوجّهه[/gold] تاليًا.",
+  "PSEUDORANDOM.preview": "التالي: [gold]وجّه[/gold] جرم [gold]{Orb}[/gold] واحدًا.",
+  "PSEUDORANDOM.title": "شبه عشوائي",
+  "QUANTIZATION.description": "تتطلب [gold]أجرام الخطأ[/gold] خانات فارغة، ولا تدفع الأجرام الأخرى أو تزيحها، و[gold]تُطلقها[/gold] أنواع الأجرام الأخرى.",
+  "QUANTIZATION.title": "تكميم"
+}

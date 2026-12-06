@@ -1,0 +1,10 @@
+{
+  "ANY_LOCATION.description": "اختر بطاقة لتتخلص منها من [gold]كومة السحب[/gold] أو [gold]اليد[/gold] أو [gold]كومة المهملات[/gold] ثم [gold]كومة الاستهلاك[/gold] بهذا الترتيب.",
+  "ANY_LOCATION.title": "أي موقع",
+  "EVERYONE.description": "جميع اللاعبين والأعداء.",
+  "EVERYONE.title": "الجميع",
+  "INTENT_MODEL.description": "أضف بطاقة مؤقتة قابلة للعب، مبنية على نية العدو الحالية، إلى [gold]يدك[/gold].",
+  "INTENT_MODEL.title": "نموذج النية",
+  "RANDOM_RELIC.description": "[gold]أثر[/gold] مؤقت عشوائي لهذه المعركة. يُزال بعد انتهاء المعركة.",
+  "RANDOM_RELIC.title": "أثر مؤقت"
+}

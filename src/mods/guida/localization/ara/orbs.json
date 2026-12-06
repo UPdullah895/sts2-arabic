@@ -1,0 +1,5 @@
+{
+  "GUIDASEXPAND-DEFECT_SENTRY_BIT_ORB.description": "[gold]سلبي:[/gold] في نهاية دورك، ألحق 5 ضررًا بالعدو صاحب أعلى HP واكسب 5 [gold]درعًا[/gold].\n[gold]إطلاق:[/gold] اكسب {energyIcons(1)}. اسحب بطاقة واحدة.",
+  "GUIDASEXPAND-DEFECT_SENTRY_BIT_ORB.smartDescription": "[gold]سلبي:[/gold] في نهاية دورك، ألحق [blue]{Passive}[/blue] ضررًا بالعدو صاحب أعلى HP واكسب [blue]{Passive}[/blue] [gold]درعًا[/gold].\n[gold]إطلاق:[/gold] اكسب {energyIcons(1)}. اسحب [blue]1[/blue] بطاقة.",
+  "GUIDASEXPAND-DEFECT_SENTRY_BIT_ORB.title": "قطعة الحارس"
+}
