@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ArabicCardToggle")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+257371134d4d78fc0207e41073d055b8d0a742ab")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f310e15947e6b9a2acb53fd3565e16f08e73b4a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("ArabicCardToggle")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ArabicCardToggle")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
