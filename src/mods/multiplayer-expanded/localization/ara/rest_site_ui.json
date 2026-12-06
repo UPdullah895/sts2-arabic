@@ -1,0 +1,5 @@
+{
+  "OPTION_MEND.description": "استعد {HasTarget:{Name}|شخصًا آخر} صحة بنسبة 30% من الحد الأقصى{HasTarget: ({Heal})|}.{ExtraText}",
+  "OPTION_REVIVE_ALL.description": "أحيِ كل لاعب سقط، واستعد لكل واحد منهم صحة بنسبة 30% من الحد الأقصى.{ExtraText}",
+  "OPTION_REVIVE_ALL.name": "إحياء الجميع"
+}

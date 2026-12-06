@@ -1,0 +1,10 @@
+{
+  "MULTIPLAYEREXPANDED-DECIMILLIPEDE_RING_ELITE.loss": "علق {character} في لفات [gold]{encounter}[/gold].",
+  "MULTIPLAYEREXPANDED-DECIMILLIPEDE_RING_ELITE.title": "ديسيميليبيد الملتف",
+  "MULTIPLAYEREXPANDED-QUEEN_AND_AEONGLASS_BOSS.loss": "قضى [gold]{encounter}[/gold] على {character} في لمح البصر.",
+  "MULTIPLAYEREXPANDED-QUEEN_AND_AEONGLASS_BOSS.title": "زجاج الأيون والملكة",
+  "MULTIPLAYEREXPANDED-QUEEN_AND_TEST_SUBJECT_BOSS.loss": "أضافت [gold]{encounter}[/gold] قطعة من {character} إلى مجموعتها.",
+  "MULTIPLAYEREXPANDED-QUEEN_AND_TEST_SUBJECT_BOSS.title": "الملكة وموضوع الاختبار",
+  "MULTIPLAYEREXPANDED-TEST_SUBJECT_AND_AEONGLASS_BOSS.loss": "لم يتقبل [gold]{encounter}[/gold] إزعاج {character} بلطف.",
+  "MULTIPLAYEREXPANDED-TEST_SUBJECT_AND_AEONGLASS_BOSS.title": "موضوع الاختبار وزجاج الأيون"
+}
