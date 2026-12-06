@@ -26,6 +26,30 @@
 
 **المجموع المعروض upstream: 8,145 نصًا.** الفروع الخمسة مدفوعة ومتحقَّق منها عبر `git ls-remote`.
 
+### حالة الطلبات (٦ ديسمبر)
+
+كل الطلبات الخمسة مفتوحة في المستودعات (`mergeable=true`، بلا تعليقات من المشرفين):
+
+| المود | الطلب |
+|---|---|
+| Downfall | lamali292/Downfall#85 |
+| LittleWizard | wsl114514/LittleWizard#477 |
+| Into the Spireverse | Shadowfall-Team/IntoTheSpireverse#313 |
+| Ancients Awakened | BubbleTanks/AncientsAwakened#19 |
+| ARAM: Mayhem | s1f102500012/HextechRunes#66 |
+
+**Downfall وLittleWizard**: المستودعان يطلبان موافقة مشرف قبل استقبال طلبات الخارج،
+فأُضيف تعليق تواصل مباشر على كل طلب (ليس طلبًا جديدًا):
+- https://github.com/lamali292/Downfall/pull/85#issuecomment-7458000342
+- https://github.com/wsl114514/LittleWizard/pull/477#issuecomment-7457998734
+
+النصّان محفوظان في `pr-work/comment-downfall.md` و`pr-work/comment-littlewizard.md`،
+والقالب العام لأي مستودع يمنع الطلبات في `docs/MAINTAINER.md`.
+
+> ملاحظة تقنية: التوكن يستطيع **التعليق** على الـissues والطلبات، لكنه لا يستطيع
+> **إنشاء** طلب سحب على مستودعات الآخرين. لا تُكرَّر المتابعة أكثر من مرة كل أسبوعين.
+
+
 ملاحظات لكل مستودع:
 
 - **Downfall**: الترجمة موزّعة على **تسعة** مجلدات شخصيات (`mod/<Character>/localization/ara/`)،
