@@ -1,0 +1,12 @@
+{
+  "id": "ArabicCardCompare",
+  "name": "Arabic ↔ English card compare",
+  "author": "abdullah",
+  "description": "يعرض نص كل بطاقة بالعربية ثم الإنجليزية تحته للمقارنة. عطّله عند اللعب العادي.",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}
