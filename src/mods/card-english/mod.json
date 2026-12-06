@@ -1,0 +1,12 @@
+{
+  "id": "ArabicCardEnglishMode",
+  "name": "Arabic cards — English comparison mode",
+  "author": "abdullah",
+  "description": "وضع المقارنة: يعرض نصوص البطاقات بالإنجليزية الأصلية بدل العربية. عطّله للعودة للعربية.",
+  "version": "0.0.0",
+  "min_game_version": "0.114.0",
+  "has_pck": true,
+  "has_dll": false,
+  "dependencies": [],
+  "affects_gameplay": false
+}
