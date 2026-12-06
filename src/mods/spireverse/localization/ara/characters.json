@@ -1,4 +1,4 @@
-{
+﻿{
   "INTOTHESPIREVERSE-SHADOW_DEFECT.aromaPrinciple": "حكاية",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.banter.alive.endTurnPing": "رسالة تعاون للاستعجال بإنهاء الدور",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.banter.dead.endTurnPing": "...",
@@ -11,6 +11,7 @@
   "INTOTHESPIREVERSE-SHADOW_DEFECT.pronounObject": "إياه",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.pronounPossessive": "له",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.pronounSubject": "هو",
+  "INTOTHESPIREVERSE-SHADOW_DEFECT.shortTitle": "المعطوب",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.title": "المعطوب الظلي",
   "INTOTHESPIREVERSE-SHADOW_DEFECT.titleObject": "المعطوب الظلي",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.aromaPrinciple": "حكاية",
@@ -25,6 +26,7 @@
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.pronounObject": "إياه",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.pronounPossessive": "له",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.pronounSubject": "هو",
+  "INTOTHESPIREVERSE-SHADOW_IRONCLAD.shortTitle": "الزلزالي",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.title": "الزلزالي",
   "INTOTHESPIREVERSE-SHADOW_IRONCLAD.titleObject": "الزلزالي",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.aromaPrinciple": "حكاية",
@@ -39,6 +41,7 @@
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.pronounObject": "إياها",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.pronounPossessive": "لها",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.pronounSubject": "هي",
+  "INTOTHESPIREVERSE-SHADOW_NECROBINDER.shortTitle": "رابط الموتى",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.title": "رابط الموتى الظلي",
   "INTOTHESPIREVERSE-SHADOW_NECROBINDER.titleObject": "رابط الموتى الظلي",
   "INTOTHESPIREVERSE-SHADOW_REGENT.aromaPrinciple": "حكاية",
@@ -53,6 +56,7 @@
   "INTOTHESPIREVERSE-SHADOW_REGENT.pronounObject": "إياه",
   "INTOTHESPIREVERSE-SHADOW_REGENT.pronounPossessive": "له",
   "INTOTHESPIREVERSE-SHADOW_REGENT.pronounSubject": "هو",
+  "INTOTHESPIREVERSE-SHADOW_REGENT.shortTitle": "القبطان",
   "INTOTHESPIREVERSE-SHADOW_REGENT.title": "القبطان",
   "INTOTHESPIREVERSE-SHADOW_REGENT.titleObject": "القبطان",
   "INTOTHESPIREVERSE-SHADOW_SILENT.aromaPrinciple": "الحيرة نعمة. عقلي سيهديني السبيل.",
@@ -67,6 +71,7 @@
   "INTOTHESPIREVERSE-SHADOW_SILENT.pronounObject": "إياها",
   "INTOTHESPIREVERSE-SHADOW_SILENT.pronounPossessive": "لها",
   "INTOTHESPIREVERSE-SHADOW_SILENT.pronounSubject": "هي",
+  "INTOTHESPIREVERSE-SHADOW_SILENT.shortTitle": "المريدة",
   "INTOTHESPIREVERSE-SHADOW_SILENT.title": "المريدة",
   "INTOTHESPIREVERSE-SHADOW_SILENT.titleObject": "المريدة"
 }

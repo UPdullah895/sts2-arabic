@@ -1,4 +1,4 @@
-{
+﻿{
   "INTOTHESPIREVERSE-AGENT_OF_CHAOS_POWER.description": "تكتسب جميع الهجمات [gold]تسللًا[/gold].\nكلما تخلّيت عن بطاقة، [gold]استهلكها[/gold].",
   "INTOTHESPIREVERSE-AGENT_OF_CHAOS_POWER.smartDescription": "تكتسب جميع الهجمات [gold]تسللًا[/gold].\nكلما تخلّيت عن بطاقة، [gold]استهلكها[/gold].",
   "INTOTHESPIREVERSE-AGENT_OF_CHAOS_POWER.title": "عميل الفوضى",
@@ -230,7 +230,7 @@
   "INTOTHESPIREVERSE-STARBURST_POWER.title": "انفجار نجمي",
   "INTOTHESPIREVERSE-STONE_HEALTH_POWER.description": "استعد فورًا HP التالية التي تخسرها.",
   "INTOTHESPIREVERSE-STONE_HEALTH_POWER.smartDescription": "استعد فورًا [blue]{Amount}[/blue] HP التالية التي تخسرها.",
-  "INTOTHESPIREVERSE-STONE_HEALTH_POWER.title": "صحة حجرية",
+  "INTOTHESPIREVERSE-STONE_HEALTH_POWER.title": "صحة الحجر",
   "INTOTHESPIREVERSE-TASTY_MORSELS_POWER.description": "كلما [gold]استُهلكت[/gold] بطاقة [gold]زائلة[/gold]، اكسب [blue]1[/blue] [gold]تصفيحًا[/gold].",
   "INTOTHESPIREVERSE-TASTY_MORSELS_POWER.smartDescription": "كلما [gold]استُهلكت[/gold] بطاقة [gold]زائلة[/gold]، اكسب [blue]{Amount}[/blue] [gold]تصفيحًا[/gold].",
   "INTOTHESPIREVERSE-TASTY_MORSELS_POWER.title": "لقيمات شهية",

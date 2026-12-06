@@ -1,4 +1,4 @@
-{
+﻿{
   "INTOTHESPIREVERSE-ABRA_CADAVER.description": "اكسب 1 [gold]قوة[/gold] هذا الدور عن كل بطاقات [purple]اللعنة[/purple] لديك +2.{InCombat:\n(اكسب {CalculatedStr} [gold]قوة[/gold])|}",
   "INTOTHESPIREVERSE-ABRA_CADAVER.title": "أبرا كادافرا",
   "INTOTHESPIREVERSE-AFTERSHOCK.description": "اختر هجومًا في [gold]كومة المهملات[/gold] بتكلفة {IfUpgraded:show:X|X-1} أو أقل.\nالعبها مرتين.",
@@ -384,7 +384,7 @@
   "INTOTHESPIREVERSE-MAYDAY.title": "استغاثة!",
   "INTOTHESPIREVERSE-MEDIUM_ROCK.description": "ألحق {Damage:diff()} ضررًا.",
   "INTOTHESPIREVERSE-MEDIUM_ROCK.title": "صخرة متوسطة",
-  "INTOTHESPIREVERSE-MEGALITH.description": "اكسب {StoneHealthPower:diff()} [gold]صحة حجرية[/gold].",
+  "INTOTHESPIREVERSE-MEGALITH.description": "اكسب {StoneHealthPower:diff()} [gold]صحة الحجر[/gold].",
   "INTOTHESPIREVERSE-MEGALITH.title": "مغليث",
   "INTOTHESPIREVERSE-MIND_SLITHER.description": "أضف [purple]أجوف[/purple] [gold]وميضًا[/gold] إلى [gold]أيدي[/gold] جميع اللاعبين.",
   "INTOTHESPIREVERSE-MIND_SLITHER.title": "زحف العقل",

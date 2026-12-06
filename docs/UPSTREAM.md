@@ -1,32 +1,53 @@
-# طلبات السحب إلى مستودعات المودات
+# طلبات الدمج upstream
 
-الفرع جاهز في نسخة (fork) باسم `UPdullah895`، باسم `arabic-localization`، والملفات
-مطابقة لبنية المستودع (نفس المفاتيح، نفس الترميز، نفس الوسوم).
+## ✅ دُمج
 
-| المود | المستودع | النصوص | الحالة |
+| المود | المستودع | النصوص | الطلب |
 |---|---|---:|---|
-| BaseLib | Alchyr/BaseLib-StS2 | 109 | **رُفع الطلب** |
-| Minty Spire 2 | erasels/Minty-Spire-2 | 25 | **رُفع الطلب** |
+| BaseLib | Alchyr/BaseLib-StS2 | 109 | **#447 MERGED** (2026-12-05) |
+| Minty Spire 2 | erasels/Minty-Spire-2 | 25 | **#67 MERGED** (2026-12-05) |
 
-> Import Vanilla Saves (10 نصوص) استُثني بقرار المالك: نصوصه واجهة إعداد لمرة واحدة
-| ولا يستحق حزمة، وحُذفت حزمته من المشروع.
+> مفاتيح هذين المودين باقية في حزمنا مؤقتًا. تُحذف من `src/mods/<slug>/` **بعد**
+> صدور نسخة ورشة تحتوي `ara/`، حتى لا تنكسر العربية لمن ما زال على نسخة قديمة.
 
+## 🟡 فروع جاهزة — تحتاج ضغطة واحدة
 
-> التوكن المستخدم لا يملك صلاحية إنشاء طلب سحب على مستودعات الآخرين
-> (`Resource not accessible by integration`)، لذلك يُفتح الطلب بضغطة واحدة من الروابط أعلاه.
-> نص الطلب محفوظ في `~/Documents/Projects/pr-work/pr-{baselib,minty,importvanilla}.md`.
+التوكن الحالي لا يملك صلاحية إنشاء طلب على مستودعات الآخرين
+(`Resource not accessible by integration`)، فالفرع مدفوع إلى fork ومعه نص الطلب.
+الخطوة: افتح الرابط ← اضغط **Create pull request** ← الصق نص `pr-<slug>.md`.
+
+| المود | المستودع | الفرع | النصوص | رابط المقارنة | نص الطلب |
+|---|---|---|---:|---|---|
+| Downfall | lamali292/Downfall | `arabic-localization` | 3,527 | https://github.com/lamali292/Downfall/compare/main...UPdullah895:arabic-localization?expand=1 | `pr-work/pr-downfall.md` |
+| ARAM: Mayhem | s1f102500012/HextechRunes | `arabic-localization` | 2,055 | https://github.com/s1f102500012/HextechRunes/compare/main...UPdullah895:arabic-localization?expand=1 | `pr-work/pr-hextechrunes.md` |
+| Into the Spireverse | Shadowfall-Team/IntoTheSpireverse | `arabic-localization` | 1,477 | https://github.com/Shadowfall-Team/IntoTheSpireverse/compare/main...UPdullah895:arabic-localization?expand=1 | `pr-work/pr-spireverse.md` |
+| LittleWizard | wsl114514/LittleWizard | `arabic-localization` | 635 | https://github.com/wsl114514/LittleWizard/compare/master...UPdullah895:arabic-localization?expand=1 | `pr-work/pr-littlewizard.md` |
+| Ancients Awakened | BubbleTanks/AncientsAwakened | `arabic-localization` | 451 | https://github.com/BubbleTanks/AncientsAwakened/compare/master...UPdullah895:arabic-localization?expand=1 | `pr-work/pr-ancients.md` |
+
+**المجموع المعروض upstream: 8,145 نصًا.** الفروع الخمسة مدفوعة ومتحقَّق منها عبر `git ls-remote`.
+
+ملاحظات لكل مستودع:
+
+- **Downfall**: الترجمة موزّعة على **تسعة** مجلدات شخصيات (`mod/<Character>/localization/ara/`)،
+  لا مجلد واحد. تغطية 3527/3527 = ١٠٠٪.
+- **HextechRunes**: المستودع فيه حزمة إضافية `HextechRunesSponsorPack/assets/localization`
+  و«ARAM Extra» (192 نصًا) جاهزة لها أيضًا لكن لم تُدفع — تُضاف بنفس الفرع عند الحاجة.
+- **IntoTheSpireverse**: المستودع أحدث من نسخة الورشة؛ أُضيفت 27 مفتاحًا جديدًا (شخصيات
+  بديلة، جرم الإنتروبيا، شاشة الإعدادات) ووُحّد «صحة الحجر».
+- **LittleWizard / Ancients**: بعض القيم غير قابلة للترجمة (مسارات `event:/sfx/…`، «...»، أرقام الزيارات)
+  نُقلت كما هي.
+- **The Flaw** (ThatSoloTaco/sts2-flaw-character): المستودع نسخة مبكّرة فيها 117 سطر حوار فقط
+  بمفاتيح لا تطابق المنشور (416) — **لا يُرسل الآن**.
 
 ## ما يقوله الطلب للمطور
 
-1. اللعبة **بالفعل** فيها لغة `ara` رسمية في فرع public-beta: موجودة في `_supportedLanguages`،
-   ومعها `RtlControlUtils` وخط Alyamama و`ArabicPluralRule`، لكنها **مخفية** (تظهر بضغط Ctrl/Alt).
-2. لذلك لا يحتاج المود أي تعديل كود: مجرد مجلد `localization/ara/` يكفي ليظهر عربيًا
-   لمن اختار العربية.
-3. الملفات مطابقة لـ`eng` مفتاحًا بمفتاح، والـplaceholders والوسوم محفوظة.
-4. ملاحظة لـBaseLib: مصفوفة `LanguagePreference` في `DefaultLoc.cs` لا تضم `ara`؛
-   لا تؤثر في هذا الطلب لكن إضافتها تُكمل القائمة.
+1. اللعبة فيها `ara` رسمية في `public-beta`: موجودة في `_supportedLanguages`، معها
+   `RtlControlUtils` وخط Alyamama و`ArabicPluralRule`، لكنها **مخفية** (تظهر بضغط Ctrl/Alt).
+2. لذلك لا يحتاج المود أي تعديل كود: مجلد `localization/ara/` يكفي.
+3. الملفات مطابقة لـ`eng` مفتاحًا بمفتاح، والـplaceholders والوسوم محفوظة (فحص آلي).
+4. الترميز وBOM مطابقان لملفات `eng` حتى يبقى الفرق نظيفًا في المراجعة.
 
 ## بعد الدمج
 
 تُحذف مفاتيح المود من `src/mods/<slug>/` ومن الحزمة المجمعة، ويبقى التعريب داخل المود
-نفسه — النسخة الرسمية أولى.
+نفسه — النسخة الرسمية أولى. ويُسجَّل ذلك في `docs/MODS.md`.
