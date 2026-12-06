@@ -1,0 +1,9 @@
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/bin/Release/net9.0/ArabicCardToggle.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.csproj.AssemblyReference.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.GeneratedMSBuildEditorConfig.editorconfig
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.AssemblyInfoInputs.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.AssemblyInfo.cs
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.csproj.CoreCompileInputs.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ArabicCardToggle.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/refint/ArabicCardToggle.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/ArabicCardToggle/obj/Release/net9.0/ref/ArabicCardToggle.dll
