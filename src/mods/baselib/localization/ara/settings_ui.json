@@ -11,7 +11,6 @@
   "BASELIB-HARMONY_PATCH_DUMP_ON_FIRST_MAIN_MENU.hover.desc": "مرة واحدة في كل جلسة، بعد اكتمال تحميل القائمة الرئيسية، يُكتب التقرير إن كان مسار الخرج محددًا.",
   "BASELIB-HARMONY_PATCH_DUMP_ON_FIRST_MAIN_MENU.title": "التفريغ عند أول تحميل للقائمة الرئيسية",
   "BASELIB-HARMONY_PATCH_DUMP_OUTPUT_PATH.hover.desc": "مكان كتابة تقرير الرقع. استخدم «استعراض» لاختيار ملف، أو اكتب مسارًا كاملًا أو مسار Godot من نوع user://.",
-  "BASELIB-HARMONY_PATCH_DUMP_OUTPUT_PATH.placeholder": "Absolute path or user://… (e.g. user://baselib_harmony_patch_dump.log)",
   "BASELIB-HARMONY_PATCH_DUMP_OUTPUT_PATH.title": "مسار ملف الخرج",
   "BASELIB-LIMITED_LOG_SIZE.hover.desc": "أقصى عدد أسطر يُحتفظ به في نافذة السجل داخل اللعبة.",
   "BASELIB-LIMITED_LOG_SIZE.sliderFormat": "{0:0} سطرًا",
@@ -22,7 +21,6 @@
   "BASELIB-LOG_SECTION.title": "نافذة السجل/الطرفية",
   "BASELIB-MOD_CONFIG_MODS_TITLE": "المودات",
   "BASELIB-MOD_CONFIG_SEARCH_PLACEHOLDER": "ابحث في المودات...",
-  "BASELIB-MOD_ID_DISPLAY_MODE.Id": "Id",
   "BASELIB-MOD_ID_DISPLAY_MODE.IdAndName": "المعرّف والاسم",
   "BASELIB-MOD_ID_DISPLAY_MODE.Name": "الاسم",
   "BASELIB-MOD_ID_DISPLAY_MODE.hover.desc": "الصيغة المستخدمة لعرض معلومات المودات.",
@@ -56,8 +54,6 @@
   "BASELIB-SHOW_RELIC_MOD_SOURCE.hover.desc": "يضيف مصدر المود إلى تلميحات الآثار.",
   "BASELIB-SHOW_RELIC_MOD_SOURCE.title": "الآثار",
   "BASELIB-UNKNOWN_MOD_NAME": "اسم مود غير معروف",
-  "BASELIB-WHAT_MOD_SECTION.title": "WhatMod",
   "BASELIB.MOD_CONFIG_SETTINGS_ROW.button": "افتح الإعدادات",
-  "BASELIB.MOD_CONFIG_SETTINGS_ROW.title": "إعدادات المودات (BaseLib)",
-  "BASELIB.mod_title": "BaseLib"
+  "BASELIB.MOD_CONFIG_SETTINGS_ROW.title": "إعدادات المودات (BaseLib)"
 }

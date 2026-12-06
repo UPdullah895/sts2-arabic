@@ -18,8 +18,6 @@
   "GUARDIAN-FRAGMENTED_GEM.title": "جوهرة مفتّتة",
   "GUARDIAN-GARNET_GEM.description": "طبّق {Gem:diff()} [gold]وهنًا[/gold] على جميع الأعداء.",
   "GUARDIAN-GARNET_GEM.title": "عقيق أحمر",
-  "GUARDIAN-GEM_MODEL_JSON_CONVERTER.description": "",
-  "GUARDIAN-GEM_MODEL_JSON_CONVERTER.title": "",
   "GUARDIAN-ONYX_GEM.description": "[gold]لمّع[/gold] {Gem:diff()}.",
   "GUARDIAN-ONYX_GEM.title": "أونيكس",
   "GUARDIAN-OPAL_GEM.description": "اسحب {Gem:plural:بطاقة|{Gem:diff()} بطاقات}.",

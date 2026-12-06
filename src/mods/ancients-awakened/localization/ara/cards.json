@@ -5,7 +5,6 @@
   "ANCIENTSAWAKENED-CINDERBORN.title": "مولود الجمر",
   "ANCIENTSAWAKENED-COSMIC_DEFEND.description": "اكسب {Block:diff()} [gold]درعًا[/gold].\nأضف بطاقة تابع عشوائية واحدة إلى [gold]يدك[/gold].",
   "ANCIENTSAWAKENED-COSMIC_DEFEND.title": "دفاع كوني",
-  "ANCIENTSAWAKENED-COSMIC_DUST.description": "",
   "ANCIENTSAWAKENED-COSMIC_DUST.title": "غبار كوني",
   "ANCIENTSAWAKENED-COSMIC_STRIKE.description": "ألحق {Damage:diff()} ضررًا.\n[gold]صقل[/gold] {Forge:diff()}.\nاكسب {Stars:starIcons()}.",
   "ANCIENTSAWAKENED-COSMIC_STRIKE.title": "ضربة كونية",

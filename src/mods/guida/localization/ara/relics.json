@@ -12,7 +12,6 @@
   "GUIDASEXPAND-DEFECT_BITCOIN.flavor": "«تفوح منه رائحة التيوليب قليلًا.»",
   "GUIDASEXPAND-DEFECT_BITCOIN.title": "بيتكوين",
   "GUIDASEXPAND-DEFECT_BOOTLOADER.description": "في بداية المعركة، أضف [blue]1[/blue] [gold]قدرة[/gold] عشوائية و[blue]1[/blue] بطاقة عشوائية بتكلفة [blue]0[/blue] إلى [gold]يدك[/gold].",
-  "GUIDASEXPAND-DEFECT_BOOTLOADER.flavor": "shutdown /r /fw /t 0",
   "GUIDASEXPAND-DEFECT_BOOTLOADER.title": "محمّل الإقلاع",
   "GUIDASEXPAND-DEFECT_ICE_CUBE_TRAY.description": "كل [blue]{Turns}[/blue] أدوار، اكسب [gold]خانة جرم[/gold] تحتوي على [gold]جرم[/gold] [gold]صقيع[/gold].",
   "GUIDASEXPAND-DEFECT_ICE_CUBE_TRAY.flavor": "«من دواعي الثلج أن ألقاك.»",

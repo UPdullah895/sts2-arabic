@@ -1,4 +1,3 @@
 {
-  "HEXTECH_STRENGTH.description": "سيكتسب هذا العدو [blue]{Amount}[/blue] [gold]قوة[/gold] بعد حركته.",
-  "HEXTECH_STRENGTH.label": "+{Amount}"
+  "HEXTECH_STRENGTH.description": "سيكتسب هذا العدو [blue]{Amount}[/blue] [gold]قوة[/gold] بعد حركته."
 }

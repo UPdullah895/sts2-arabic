@@ -199,8 +199,6 @@
   "WATCHER_INNER_PEACE.title": "سلام داخلي",
   "WATCHER_INSIGHT.description": "اسحب {MagicNumber:diff()} بطاقات.",
   "WATCHER_INSIGHT.title": "بصيرة",
-  "WATCHER_INTENT_PROXY.description": "{EnemyName}\n{IntentSummary}",
-  "WATCHER_INTENT_PROXY.title": "{IntentTitle}",
   "WATCHER_JUDGMENT.description": "إن كانت صحة العدو {MagicNumber:diff()} أو أقل، اجعل\nصحته 0.",
   "WATCHER_JUDGMENT.title": "حكم",
   "WATCHER_JUDGMENT_V2.description": "إن كانت صحة العدو {MagicNumber:diff()} أو أقل، اجعلها 0.\nكل قتلة ترفع العتبة دائمًا بمقدار {IfUpgraded:show:3|2} لبقية الجولة.",

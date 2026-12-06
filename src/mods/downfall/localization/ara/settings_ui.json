@@ -4,7 +4,6 @@
   "DOWNFALL-CHARACTER_MISMATCH.apply": "زامن وأعد التشغيل",
   "DOWNFALL-CHARACTER_MISMATCH.body": "المضيف فعّل شخصيات Downfall مختلفة عن شخصياتك المفعّلة.\n\n{table}\n\nأتريد استخدام إعدادات المضيف؟ ستُعاد اللعبة وستنضم إلى الردهة من جديد.",
   "DOWNFALL-CHARACTER_MISMATCH.cancel": "إلغاء",
-  "DOWNFALL-CHARACTER_MISMATCH.combined": "{characters}\n\n{original}",
   "DOWNFALL-CHARACTER_MISMATCH.table.character": "الشخصية",
   "DOWNFALL-CHARACTER_MISMATCH.table.host": "المضيف",
   "DOWNFALL-CHARACTER_MISMATCH.table.you": "أنت",
@@ -45,6 +44,5 @@
   "DOWNFALL-UI.title": "الواجهة",
   "DOWNFALL-UPLOAD_METRICS.hover.desc": "تُرسل بيانات اللعب للمساعدة في إصلاح الأخطاء وموازنة المود. تُرسل فقط عند اللعب بشخصية من Downfall.\n\nلا تُجمع أي معلومات تعريف شخصية.",
   "DOWNFALL-UPLOAD_METRICS.title": "رفع بيانات اللعب",
-  "DOWNFALL-VOTING_SCREEN.ROW_TITLE": "التصويت",
-  "DOWNFALL.mod_title": "Downfall"
+  "DOWNFALL-VOTING_SCREEN.ROW_TITLE": "التصويت"
 }

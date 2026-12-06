@@ -32,7 +32,6 @@
   "MULTIPLAYEREXPANDED-FORGOTTEN_CLASP.flavor": "انتزع شخص آخر هذا المشبك من معطفه ولم يتكبد عناء إصلاحه، لكنك ستستخدمه لترميم سترة صديق.",
   "MULTIPLAYEREXPANDED-FORGOTTEN_CLASP.title": "مشبك منسي",
   "MULTIPLAYEREXPANDED-GIFTING_KIT.description": "عند الالتقاط، اختر بطاقة غير محسّنة في مجموعتك، [gold]طوّرها[/gold]، وامنح نسخة منها لجميع اللاعبين الآخرين، ثم افقد نسختك.",
-  "MULTIPLAYEREXPANDED-GIFTING_KIT.flavor": "",
   "MULTIPLAYEREXPANDED-GIFTING_KIT.title": "عدة الإهداء",
   "MULTIPLAYEREXPANDED-LOST_GEAR.description": "في كل معركة، عند أول مرة تكسب فيها [gold]طاقة[/gold] بفعل بطاقة، يكسب لاعب آخر عشوائي المقدار نفسه.",
   "MULTIPLAYEREXPANDED-LOST_GEAR.flavor": "فقد شخص آخر هذا الترس ولم يتكبد عناء تركيبه مجددًا، لكنك ستجد شيئًا آخر يحتاجه.",
@@ -79,6 +78,5 @@
   "MULTIPLAYEREXPANDED-THIGH_PILLOW.flavor": "هذه الراحة الناعمة هدية تستطيع أن تدلّ الآخرين عليها، لكنك لن تنالها لنفسك أبدًا.",
   "MULTIPLAYEREXPANDED-THIGH_PILLOW.title": "وسادة الفخذ",
   "MULTIPLAYEREXPANDED-THROWING_SHIELD.description": "يمكن لبطاقات [gold]الدفاع[/gold] لديك الآن استهداف اللاعبين الآخرين. وعند استخدامها على زملاء الفريق، تمنحهم [blue]{Block}[/blue] [gold]درعًا[/gold] إضافيًا.",
-  "MULTIPLAYEREXPANDED-THROWING_SHIELD.flavor": "",
   "MULTIPLAYEREXPANDED-THROWING_SHIELD.title": "درع الرمي"
 }

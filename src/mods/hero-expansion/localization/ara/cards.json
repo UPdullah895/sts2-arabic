@@ -52,7 +52,6 @@
   "THEHEROEXPANSION-FIRE.description": "أضف {Cards:plural:[gold]{IfUpgraded:show:مأمور تابع+|مأمور تابع}[/gold]|{} [gold]{IfUpgraded:show:مأموري تابع+|مأموري تابع}[/gold]} إلى [gold]يدك[/gold].",
   "THEHEROEXPANSION-FIRE.title": "نار!!!",
   "THEHEROEXPANSION-FMA.description": "اكسب {DexterityPower:diff()} [gold]رشاقة[/gold].\nتعمل [gold]الرشاقة[/gold] أيضًا عمل [gold]القوة[/gold].",
-  "THEHEROEXPANSION-FMA.title": "F=ma",
   "THEHEROEXPANSION-FROM_THE_GRAVE.description": "اكسب {Block:diff()} [gold]درعًا[/gold].\nكلما [gold]استُهلكت[/gold] هذه البطاقة، العب نسخة منها وأضفها إلى [gold]كومة السحب[/gold].",
   "THEHEROEXPANSION-FROM_THE_GRAVE.title": "من القبر",
   "THEHEROEXPANSION-GLITTER_BOMB.description": "{IfUpgraded:show:[red][shake]عفوًا. لا بأس...[/shake][/red]\n}ألحق {Damage:diff()} ضررًا بـ{IfUpgraded:show:الجميع|جميع الأعداء}\n[gold]حسّن[/gold] {IfUpgraded:show:[gold]يدك[/gold]|بطاقة في [gold]يدك[/gold]} بـ[purple]بريق[/purple].",

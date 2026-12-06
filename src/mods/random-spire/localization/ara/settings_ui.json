@@ -15,6 +15,5 @@
   "RANDOM_SPIRE_SETTINGS.enableSts1Bosses.label": "تفعيل زعماء STS1",
   "RANDOM_SPIRE_SETTINGS.sync.popupBody": "لم يصل إعداد جلسة Random Spire من المضيف إلى {count} من اللاعبين بعد. انتظر قليلًا ثم حاول مجددًا. إذا لم ينجح الأمر أبدًا، فتأكد من أن الجميع يستخدم الإصدار نفسه من Random Spire وRitsuLib.",
   "RANDOM_SPIRE_SETTINGS.sync.popupOk": "حسنًا",
-  "RANDOM_SPIRE_SETTINGS.sync.popupTitle": "لم تتم مزامنة الإعدادات بعد",
-  "RANDOM_SPIRE_SETTINGS.title": "Random Spire"
+  "RANDOM_SPIRE_SETTINGS.sync.popupTitle": "لم تتم مزامنة الإعدادات بعد"
 }

@@ -125,7 +125,6 @@
   "INTOTHESPIREVERSE-CLOTHESLINE.description": "ألحق {Damage:diff()} ضررًا.\nطبّق {WeakPower:diff()} [gold]ضعفًا[/gold].",
   "INTOTHESPIREVERSE-CLOTHESLINE.title": "ضربة الحبل",
   "INTOTHESPIREVERSE-CMBR.description": "في بداية كل دور، أضف [gold]ضجيجًا أبيض[/gold] [gold]زائلًا[/gold] إلى [gold]يدك[/gold].",
-  "INTOTHESPIREVERSE-CMBR.title": "CMBR",
   "INTOTHESPIREVERSE-COBRAS_FLASK.description": "[gold]خبيث[/gold]{IfUpgraded:show: +{Devious:diff()}|}.\nطبّق {PoisonPower:diff()} [gold]سمًّا[/gold] على عدو عشوائي.",
   "INTOTHESPIREVERSE-COBRAS_FLASK.title": "قارورة الكوبرا",
   "INTOTHESPIREVERSE-COIL_UP.description": "اكسب {Block:diff()} [gold]درعًا[/gold].\nفي المرة التالية التي تُهاجم فيها هذا الدور، طبّق {CoilUpPower:diff()} [gold]سمًّا[/gold] ردًّا.",

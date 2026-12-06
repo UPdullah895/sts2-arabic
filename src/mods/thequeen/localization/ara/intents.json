@@ -62,15 +62,5 @@
   "AMALGAM_STRENGTH_DOWN.title": "استراتيجي",
   "COMPOSITE_INTENT_TITLE_Bowlbug": "{Title}-حشرة",
   "COMPOSITE_INTENT_TITLE_Evolution": "{Title}-تطوّر",
-  "COMPOSITE_INTENT_TITLE_Kin": "{Title}-قرابة",
-  "FORMAT_AMALGAM_DRAW_LABEL": "{Count}",
-  "FORMAT_AMALGAM_ENERGY_LABEL": "{energyPrefix:energyIcons(1)}",
-  "FORMAT_AMALGAM_GENERATE_CARD_LABEL": "{Count}",
-  "FORMAT_BLOCK_SINGLE": "{Block}",
-  "FORMAT_CONSTRICT_STACKS": "{Stacks}",
-  "FORMAT_DAMAGE_MULTI": "{Damage}[font_size=18]×{Repeat}[/font_size]",
-  "FORMAT_DEBUFF_STACKS": "{Stacks}",
-  "FORMAT_STRENGTH_STACKS": "{Stacks}",
-  "FORMAT_VULNERABLE_STACKS": "{Stacks}",
-  "FORMAT_WEAK_STACKS": "{Stacks}"
+  "COMPOSITE_INTENT_TITLE_Kin": "{Title}-قرابة"
 }
