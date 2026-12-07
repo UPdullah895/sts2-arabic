@@ -19,6 +19,9 @@ public static class ToggleMod
     internal static bool Armed;
 
     private static bool _held;
+    private static bool _dumpHeld;
+    private static bool _autoDumped;
+    private static int _frameCount;
     private static bool _bound;
 
     public static void Initialize()
@@ -66,6 +69,10 @@ public static class ToggleMod
     {
         if (!_bound) { TryBind(); return; }
         bool down = Input.IsPhysicalKeyPressed(Key.F8);
+        _frameCount++;
+        if (!_autoDumped && _frameCount > 300 && LocManager.Instance != null
+            && LocManager.Instance.Language == "ara")
+        { _autoDumped = true; CardLibraryHook.Dump(); }
         if (down && !_held)
         {
             _held = true;
@@ -98,6 +105,25 @@ public static class CardLibraryHook
     private static Node _instance;
 
     public static void Remember(Node lib) => _instance = lib;
+
+    /// <summary>F9 — dump what the merged cards table really contains for a few keys.</summary>
+    public static void Dump()
+    {
+        try
+        {
+            var mgr = LocManager.Instance;
+            if (mgr == null) return;
+            var t = mgr.GetTable("cards");
+            Godot.GD.Print("[ArabicCardToggle] lang=" + mgr.Language);
+            foreach (var k in new[] { "ZAP.description", "BALL_LIGHTNING.description", "HOLOGRAM.description", "CHILL.description" })
+                Godot.GD.Print("[ArabicCardToggle] " + k + " => " + t.GetRawText(k));
+            var keys = new System.Collections.Generic.List<string>(t.Keys);
+            int zap = 0;
+            foreach (var k in keys) if (k.StartsWith("ZAP")) { zap++; if (zap < 4) Godot.GD.Print("[ArabicCardToggle] key " + k); }
+            Godot.GD.Print("[ArabicCardToggle] table keys=" + keys.Count);
+        }
+        catch (Exception e) { Godot.GD.PrintErr("[ArabicCardToggle] dump failed: " + e.Message); }
+    }
 
     public static void Refresh()
     {

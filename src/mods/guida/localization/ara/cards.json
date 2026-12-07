@@ -1,14 +1,7 @@
 {
-  "BALL_LIGHTNING.description": "ألحق {Damage:diff()} ضررًا.\nاستدعِ {Repeat:diff()} برقًا.",
   "CASCADE.description": "العب أعلى X{IfUpgraded:show:+{Increase:diff()}} بطاقات من كومة السحب.",
   "CASCADE.title": "تتابع",
-  "CHILL.description": "استدعِ {Repeat:diff()} جليدًا لكل عدو.",
   "COLD_SNAP.description": "بعد اللعب، استدعِ جرم جليد واحدًا.",
-  "COOLHEADED.description": "استدعِ {Repeat:diff()} جليدًا.\nاسحب {Cards:diff()} {Cards:plural:بطاقة|بطاقات}.",
-  "DARKNESS.description": "استدعِ {Repeat:diff()} ظلامًا.\nفعّل القدرة السلبية لكل أجرام الظلام{IfUpgraded:show: مرتين|}.",
-  "FUSION.description": "استدعِ {Repeat:diff()} بلازما.",
-  "GLACIER.description": "اكسب {Block:diff()} درعًا.\nاستدعِ {Repeat:diff()} جليدًا.",
-  "GLASSWORK.description": "اكسب {Block:diff()} درعًا.\nاستدعِ {Repeat:diff()} زجاجًا.",
   "GUIDASEXPAND-ADAPTIVE_STRIKE.description": "ألحق {Damage:diff()} ضررًا.\n[gold]حوّل[/gold] بطاقة في [gold]كومة المهملات[/gold] إلى نسخة من هذه البطاقة بتكلفة 0{energyPrefix:energyIcons(1)}.",
   "GUIDASEXPAND-ADAPTIVE_STRIKE.title": "ضربة تكيفية",
   "GUIDASEXPAND-BOUNCING_FLASK.description": "ألحق {PoisonPower:diff()} [gold]سمًّا[/gold] بعدو عشوائي {Hits} مرات.\nأضف مرة إضافية عن كل عدو.",
@@ -257,11 +250,5 @@
   "GUIDASEXPAND-TANK.title": "دبابة",
   "GUIDASEXPAND-THE_SCYTHE.description": "ألحق {Damage:diff()} ضررًا.\n[gold]استدعِ[/gold] 25% من هذا الضرر.\nتزداد هذه البطاقة بشكل دائم بمقدار {Increase:diff()} ضرر في هذه الجولة.",
   "GUIDASEXPAND-THE_SCYTHE.title": "المنجل",
-  "METEOR_STRIKE.description": "ألحق {Damage:diff()} ضررًا.\nاستدعِ {Repeat:diff()} بلازما.",
-  "NULL.description": "ألحق {Damage:diff()} ضررًا.\nطبّق {WeakPower:diff()} ضعفًا.\nاستدعِ {Repeat:diff()} ظلامًا.",
-  "RAINBOW.description": "استدعِ {Repeat:diff()} برقًا.\nاستدعِ {Repeat:diff()} جليدًا.\nاستدعِ {Repeat:diff()} ظلامًا.",
-  "SHADOW_SHIELD.description": "اكسب {Block:diff()} درعًا.\nاستدعِ {Repeat:diff()} ظلامًا.",
-  "SHATTER.description": "[gold]استهلاك[/gold]. ألحق {Damage:diff()} ضررًا لجميع الأعداء. [gold]أطلق[/gold] كل أجرامك مرتين.",
-  "SPINNER.description": "{IfUpgraded:show:استدعِ {Repeat:diff()} زجاجًا.\n|}في بداية دورك، استدعِ {SpinnerPower:diff()} زجاجًا.",
-  "ZAP.description": "استدعِ {Repeat:diff()} برقًا."
+  "SHATTER.description": "[gold]استهلاك[/gold]. ألحق {Damage:diff()} ضررًا لجميع الأعداء. [gold]أطلق[/gold] كل أجرامك مرتين."
 }
