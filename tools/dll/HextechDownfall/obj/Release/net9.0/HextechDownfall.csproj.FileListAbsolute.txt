@@ -1,0 +1,9 @@
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.csproj.AssemblyReference.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.GeneratedMSBuildEditorConfig.editorconfig
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.AssemblyInfoInputs.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.AssemblyInfo.cs
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.csproj.CoreCompileInputs.cache
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/bin/Release/net9.0/HextechDownfall.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/HextechDownfall.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/refint/HextechDownfall.dll
+/home/updullah/Documents/Projects/STS2-Arabic/tools/dll/HextechDownfall/obj/Release/net9.0/ref/HextechDownfall.dll
