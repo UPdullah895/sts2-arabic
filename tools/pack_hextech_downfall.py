@@ -109,6 +109,38 @@ for cls, icon, en_t, ar_t, turns, cards, en_f, ar_f in ROSTER:
     LOC["ara"][f"{key}.description"] = describe_ar(turns, cards)
     LOC["ara"][f"{key}.flavor"] = ar_f
 
+
+# ---- enemy hexes ----------------------------------------------------------
+HEXES = [
+    ("DownfallVeilHexRelic", "DownfallVeilHexPower", "hexVeil",
+     "Twilight Veil", "حجاب الغسق",
+     "Enemies deal [blue]{Amount}[/blue] additional damage.",
+     "يلحق الأعداء [blue]{Amount}[/blue] ضررًا إضافيًا."),
+    ("DownfallEmberHexRelic", "DownfallEmberHexPower", "hexEmber",
+     "Ember Guard", "درع الجمر",
+     "Enemies gain [blue]{Amount}[/blue] additional [gold]Block[/gold].",
+     "يكسب الأعداء [blue]{Amount}[/blue] [gold]درعًا[/gold] إضافيًا."),
+    ("DownfallIronOathHexRelic", "DownfallIronOathHexPower", "hexIronOath",
+     "Iron Oath", "قَسَم الحديد",
+     "Enemies take [blue]{Amount}[/blue] less damage.",
+     "يتلقّى الأعداء ضررًا أقل بمقدار [blue]{Amount}[/blue]."),
+]
+
+for relic_cls, power_cls, icon, en_t, ar_t, en_d, ar_d in HEXES:
+    rkey = entry_of(relic_cls)
+    pkey = entry_of(power_cls)
+    stem = relic_cls[0].lower() + relic_cls[1:]
+    LOC["eng"][f"{rkey}.title"] = en_t
+    LOC["eng"][f"{rkey}.enemyDescription"] = en_d
+    LOC["eng"][f"{stem}.enemyDescription"] = en_d
+    LOC["eng"][f"{pkey}.title"] = en_t
+    LOC["eng"][f"{pkey}.description"] = en_d
+    LOC["ara"][f"{rkey}.title"] = ar_t
+    LOC["ara"][f"{rkey}.enemyDescription"] = ar_d
+    LOC["ara"][f"{stem}.enemyDescription"] = ar_d
+    LOC["ara"][f"{pkey}.title"] = ar_t
+    LOC["ara"][f"{pkey}.description"] = ar_d
+
 # ---- build the dll --------------------------------------------------------
 env = dict(os.environ, DOTNET_ROOT=os.path.expanduser("~/.dotnet-local"),
            DOTNET_CLI_TELEMETRY_OPTOUT="1")
@@ -128,8 +160,16 @@ shutil.copy2(dll, f"{out}/{MOD_ID}.dll")
 
 files = []
 for lang, table in LOC.items():
-    data = json.dumps(table, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")
-    files.append((f"{MOD_ID}/localization/{lang}/relics.json", data))
+    relics = {k: v for k, v in table.items() if not k.endswith("_POWER.title") and not k.endswith("_POWER.description")}
+    powers = {k: v for k, v in table.items() if k.endswith("_POWER.title") or k.endswith("_POWER.description")}
+    files.append((f"{MOD_ID}/localization/{lang}/relics.json",
+                  json.dumps(relics, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")))
+    files.append((f"{MOD_ID}/localization/{lang}/powers.json",
+                  json.dumps(powers, ensure_ascii=False, indent=2, sort_keys=True).encode("utf-8")))
+for _, _, _, icon, *_ in HEXES:
+    path = f"{SRC}/icons/{icon}.png"
+    if os.path.exists(path):
+        files.append((f"{MOD_ID}/images/relics/{icon}.png", open(path, "rb").read()))
 for _, icon, *_ in ROSTER:
     path = f"{SRC}/icons/{icon}.png"
     if os.path.exists(path):

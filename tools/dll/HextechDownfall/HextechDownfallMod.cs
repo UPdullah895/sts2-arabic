@@ -63,6 +63,22 @@ public static class HextechDownfallMod
             }
         }
 
-        GD.Print(LogTag + $"registered {ok.Count}/{Roster.Length} runes");
+        var hexes = new List<string>();
+        try
+        {
+            HextechRunesApi.RegisterEnemyHex<DownfallVeilHexRelic, DownfallVeilHexPower>(
+                HextechRarityTier.Gold, 2, 3, 4, EnemyHexFlags.None, AssetModId, null);
+            HextechRunesApi.RegisterEnemyHex<DownfallEmberHexRelic, DownfallEmberHexPower>(
+                HextechRarityTier.Gold, 3, 4, 5, EnemyHexFlags.None, AssetModId, null);
+            HextechRunesApi.RegisterEnemyHex<DownfallIronOathHexRelic, DownfallIronOathHexPower>(
+                HextechRarityTier.Prismatic, 15, 20, 25, EnemyHexFlags.None, AssetModId, null);
+            hexes.AddRange(["Veil", "Ember", "IronOath"]);
+        }
+        catch (Exception e)
+        {
+            GD.PrintErr(LogTag + "enemy hex registration failed: " + e.Message);
+        }
+
+        GD.Print(LogTag + $"registered {ok.Count}/{Roster.Length} runes, {hexes.Count}/3 enemy hexes");
     }
 }

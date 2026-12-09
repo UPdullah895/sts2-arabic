@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("HextechDownfall")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c90586c631cfd5591c52f52701a7269dd590c2aa")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bff2fdf6fc1b5d1479f66b6f0b557149ca7bf473")]
 [assembly: System.Reflection.AssemblyProductAttribute("HextechDownfall")]
 [assembly: System.Reflection.AssemblyTitleAttribute("HextechDownfall")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
